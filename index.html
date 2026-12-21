@@ -1,0 +1,2787 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>40 दिवसीय तीर्थ 2026-27</title>
+    <!-- शुद्ध हिंदी देवनागरी फॉन्ट्स -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+    <!-- टेलविंड सीएसएस -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        if (window.tailwind) {
+            window.tailwind.config = {
+                theme: {
+                    extend: {
+                        fontFamily: {
+                            sans: ['"Noto Sans Devanagari"', 'sans-serif'],
+                            serif: ['"Tiro Devanagari Hindi"', 'serif'],
+                        },
+                        colors: {
+                            parchment: '#FFFBF2',
+                            cream: '#FEF3C7',
+                            saffron: '#D97706',
+                            deepSaffron: '#C2410C',
+                            maroon: '#7C2D12',
+                            darkMaroon: '#431407',
+                        }
+                    }
+                }
+            };
+        }
+    </script>
+    <!-- ऑफलाइन-सुरक्षित आधारभूत शैली -->
+    <style id="appBaseStyles">
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            background-color: #FFFBF2;
+            color: #291810;
+            font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+        .hidden {
+            display: none !important;
+        }
+        .safe-wrap {
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+        .sacred-border {
+            border: 1.5px solid #F59E0B;
+            box-shadow: 0 4px 16px -2px rgba(124, 45, 18, 0.08);
+        }
+        .ornamental-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            color: #D97706;
+        }
+        .ornamental-divider::before,
+        .ornamental-divider::after {
+            content: "";
+            height: 1.5px;
+            flex: 1;
+            background: linear-gradient(90deg, transparent, #D97706, transparent);
+        }
+        .passport-frame {
+            aspect-ratio: 7 / 9;
+            position: relative;
+            overflow: hidden;
+            background-color: #ffffff;
+        }
+        .touch-btn {
+            min-height: 44px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .spinner {
+            display: inline-block;
+            width: 1.1rem;
+            height: 1.1rem;
+            border: 2.5px solid rgba(255, 255, 255, 0.35);
+            border-top-color: #ffffff;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+            vertical-align: middle;
+        }
+        input[type=number]::-webkit-inner-spin-button,
+        input[type=number]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-16 antialiased">
+
+    <!-- 1. शीर्ष मंगलाचरण एवं मुख्य शीर्षक बैनर -->
+    <header class="bg-gradient-to-b from-[#7C2D12] via-[#9A3412] to-[#C2410C] text-[#FFFBF2] shadow-lg border-b-4 border-[#F59E0B] overflow-hidden">
+        <div class="max-w-3xl mx-auto px-4 py-6 text-center">
+            <h1 id="headerTitle" class="font-serif text-xl sm:text-3xl md:text-4xl font-bold tracking-wide text-[#FEF3C7] drop-shadow-sm mb-3 max-w-full safe-wrap leading-snug">
+                40 दिवसीय तीर्थ 2026-27
+            </h1>
+            <div id="headerMantras" class="inline-block max-w-full bg-black/15 backdrop-blur-sm rounded-2xl px-4 sm:px-5 py-3 border border-[#F59E0B]/40 text-sm sm:text-lg font-medium text-[#FFFBEB] whitespace-pre-line safe-wrap leading-relaxed">🙏ॐ गं गणपतये नमः🙏
+🙏हर हर महादेव🙏
+🙏ॐ दुं दुर्गायै नमः🙏
+🙏ॐ नमो भगवते वासुदेवाय नमः🙏</div>
+        </div>
+    </header>
+
+    <!-- 2. चिपकी हुई 3-टैब नेविगेशन पट्टी -->
+    <nav class="sticky top-0 z-30 bg-[#FFFBF2]/95 backdrop-blur-md border-b border-amber-200 shadow-sm">
+        <div class="max-w-3xl mx-auto px-3 py-2 flex items-center justify-between gap-2">
+            <button type="button" id="tabBtnWrite" onclick="switchTab('write')" class="touch-btn flex-1 py-2.5 px-2 sm:px-3 rounded-xl font-bold text-sm sm:text-base transition-all bg-[#C2410C] text-white shadow-md">
+                ✍️ लिखें
+            </button>
+            <button type="button" id="tabBtnPreview" onclick="switchTab('preview')" class="touch-btn flex-1 py-2.5 px-2 sm:px-3 rounded-xl font-bold text-sm sm:text-base transition-all bg-amber-100 text-[#7C2D12] hover:bg-amber-200">
+                📜 तैयार लेख देखें
+            </button>
+            <button type="button" id="tabBtnArchive" onclick="switchTab('archive')" class="touch-btn flex-1 py-2.5 px-2 sm:px-3 rounded-xl font-bold text-sm sm:text-base transition-all bg-amber-100 text-[#7C2D12] hover:bg-amber-200 relative">
+                🗂️ सहेजे गए दिन
+                <span id="archiveCountBadge" class="hidden ml-1 inline-flex items-center justify-center px-1.5 py-0.5 text-xs font-bold bg-[#7C2D12] text-white rounded-full">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- मुख्य सामग्री क्षेत्र -->
+    <main class="max-w-3xl mx-auto px-3 sm:px-4 pt-5 space-y-6">
+
+        <!-- ==================== खंड 1: लिखें ==================== -->
+        <section id="sectionWrite" class="space-y-6">
+
+            <!-- त्वरित दैनिक क्रिया पट्टी -->
+            <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3 space-y-2.5">
+                <div class="text-xs sm:text-sm text-[#7C2D12] font-semibold flex items-center gap-1.5">
+                    <span>💾</span>
+                    <span id="autoSaveStatus">आपका लेख स्वतः सुरक्षित हो रहा है</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <button type="button" onclick="saveCurrentDayToArchive()" class="touch-btn flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-bold shadow-sm transition active:scale-95">
+                        📥 आज की यात्रा सहेजें
+                    </button>
+                    <button type="button" onclick="openNewDayModal()" class="touch-btn flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-amber-200 hover:bg-amber-300 text-[#7C2D12] text-xs sm:text-sm font-bold transition active:scale-95">
+                        🌅 नया दिन शुरू करें
+                    </button>
+                    <button type="button" onclick="downloadSelfContainedHtml()" class="touch-btn w-full sm:w-auto px-3.5 py-2 rounded-xl bg-[#C2410C] hover:bg-[#9A3412] text-white text-xs sm:text-sm font-bold shadow-sm transition active:scale-95">
+                        💾 सभी दिनों सहित संचिका डाउनलोड करें
+                    </button>
+                </div>
+            </div>
+
+            <!-- कार्ड क: शीर्षक एवं मंगलाचरण मंत्र -->
+            <div class="bg-white rounded-3xl p-4 sm:p-6 sacred-border space-y-4">
+                <div class="flex items-center gap-2 border-b border-amber-100 pb-3">
+                    <span class="text-2xl">🕉️</span>
+                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-[#7C2D12]">शीर्षक एवं मंगलाचरण मंत्र</h2>
+                </div>
+
+                <div class="space-y-1.5">
+                    <div class="flex items-center justify-between gap-2 flex-wrap">
+                        <label for="tripTitleInput" class="text-base font-bold text-[#7C2D12]">यात्रा का शीर्षक</label>
+                        <button type="button" onclick="resetTripTitle()" class="px-2.5 py-1.5 rounded-lg text-xs font-bold text-[#C2410C] bg-amber-50 hover:bg-amber-100 border border-amber-300 transition">
+                            ↺ मूल शीर्षक लाएँ
+                        </button>
+                    </div>
+                    <input type="text" id="tripTitleInput" placeholder="यहाँ यात्रा का शीर्षक लिखें..."
+                        class="w-full px-4 py-3 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] font-serif text-lg sm:text-xl font-bold text-[#7C2D12] focus:outline-none focus:border-[#D97706] transition" />
+                </div>
+
+                <div class="space-y-1.5">
+                    <div class="flex items-center justify-between gap-2 flex-wrap">
+                        <label for="topMantrasInput" class="text-base font-bold text-[#7C2D12]">मंगलाचरण मंत्र</label>
+                        <button type="button" onclick="resetTopMantras()" class="px-2.5 py-1.5 rounded-lg text-xs font-bold text-[#C2410C] bg-amber-50 hover:bg-amber-100 border border-amber-300 transition">
+                            ↺ मूल मंत्र लाएँ
+                        </button>
+                    </div>
+                    <textarea id="topMantrasInput" rows="4" placeholder="यहाँ मंगलाचरण मंत्र लिखें..."
+                        class="w-full px-4 py-3 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] text-base font-semibold text-[#C2410C] leading-relaxed focus:outline-none focus:border-[#D97706] transition resize-y"></textarea>
+                </div>
+            </div>
+
+            <!-- कार्ड ख: दैनिक यात्रा विवरण -->
+            <div class="bg-white rounded-3xl p-4 sm:p-6 sacred-border space-y-5">
+                <div class="flex items-center gap-2 border-b border-amber-100 pb-3">
+                    <span class="text-2xl">🚩</span>
+                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-[#7C2D12]">दैनिक यात्रा विवरण</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="dayInput" class="block text-base font-bold text-[#7C2D12] mb-1.5">
+                            यात्रा दिवस <span class="text-red-600">*</span>
+                        </label>
+                        <input type="text" id="dayInput" placeholder="जैसे: 1, 2, 3..."
+                            class="w-full px-4 py-3 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] text-lg font-semibold text-[#291810] focus:outline-none focus:border-[#D97706] transition" />
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-1.5">
+                            <label class="block text-base font-bold text-[#7C2D12]">दिनांक (ऐच्छिक)</label>
+                            <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-800 cursor-pointer">
+                                <input type="checkbox" id="includeDateCheck" checked class="w-4 h-4 accent-[#C2410C] rounded">
+                                <span>लेख में दिखाएँ</span>
+                            </label>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2">
+                            <select id="dateDaySelect" aria-label="दिन" class="touch-btn px-2 py-2.5 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] text-sm sm:text-base font-medium focus:outline-none focus:border-[#D97706]"></select>
+                            <select id="dateMonthSelect" aria-label="माह" class="touch-btn px-2 py-2.5 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] text-sm sm:text-base font-medium focus:outline-none focus:border-[#D97706]"></select>
+                            <select id="dateYearSelect" aria-label="वर्ष" class="touch-btn px-2 py-2.5 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] text-sm sm:text-base font-medium focus:outline-none focus:border-[#D97706]"></select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- यात्रा मार्ग -->
+                <div class="space-y-3 pt-1">
+                    <label class="block text-base font-bold text-[#7C2D12]">
+                        यात्रा मार्ग (शुरुआत स्थान से पहुँच के स्थान तक — क्रमवार)
+                    </label>
+                    <div id="stopsContainer" class="space-y-2.5"></div>
+                    <button type="button" onclick="addStop()" class="touch-btn w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-[#7C2D12] font-bold text-base border border-amber-300 transition active:scale-95">
+                        <span>➕</span>
+                        <span>नया पड़ाव जोड़ें</span>
+                    </button>
+                </div>
+
+                <!-- कुल दूरी -->
+                <div class="pt-1">
+                    <label for="kmInput" class="block text-base font-bold text-[#7C2D12] mb-1.5">
+                        दिन भर की कुल यात्रा (किलोमीटर)
+                    </label>
+                    <div class="relative flex items-center">
+                        <input type="number" id="kmInput" inputmode="decimal" min="0" step="any" placeholder="जैसे: 245"
+                            class="w-full px-4 py-3 pr-28 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] text-lg font-semibold text-[#291810] focus:outline-none focus:border-[#D97706] transition" />
+                        <span class="absolute right-4 text-base font-bold text-[#C2410C]">किलोमीटर</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- कार्ड ग: दर्शन लाभ खंड -->
+            <div class="bg-white rounded-3xl p-4 sm:p-6 sacred-border space-y-5">
+                <div class="bg-gradient-to-r from-amber-50 via-amber-100/80 to-amber-50 border-2 border-amber-300 rounded-2xl p-3.5 sm:p-4 space-y-2">
+                    <div class="flex items-center justify-between gap-2 flex-wrap">
+                        <label for="darshanCaptionInput" class="text-xs sm:text-sm font-bold text-[#7C2D12] flex items-center gap-1.5">
+                            <span>✏️</span>
+                            <span>दर्शन लाभ शीर्षक वाक्य (संपादित करें)</span>
+                        </label>
+                        <button type="button" onclick="resetDarshanCaption()" class="text-xs font-bold text-[#C2410C] bg-white/90 hover:bg-white px-2.5 py-1.5 rounded-lg border border-amber-300 transition">
+                            ↺ मूल वाक्य लाएँ
+                        </button>
+                    </div>
+                    <textarea id="darshanCaptionInput" rows="2" placeholder="यहाँ दर्शन लाभ का वाक्य लिखें..."
+                        class="w-full px-3.5 py-2.5 rounded-xl border-2 border-amber-200 bg-white font-serif text-lg sm:text-2xl font-bold text-[#7C2D12] text-center leading-snug focus:outline-none focus:border-[#D97706] transition resize-y"></textarea>
+                </div>
+
+                <div id="placesContainer" class="space-y-5"></div>
+
+                <button type="button" onclick="addPlace()" class="touch-btn w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-[#D97706] hover:bg-[#C2410C] text-white font-bold text-base sm:text-lg shadow-md transition active:scale-95">
+                    <span>🛕</span>
+                    <span>+ नया दर्शन स्थल जोड़ें</span>
+                </button>
+            </div>
+
+            <!-- कार्ड घ: यात्रा छायाचित्र दीर्घा (अधिकतम 12 पासपोर्ट आकार छायाचित्र) -->
+            <div class="bg-white rounded-3xl p-4 sm:p-6 sacred-border space-y-4">
+                <div class="flex items-center justify-between flex-wrap gap-2 border-b border-amber-100 pb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl">📸</span>
+                        <h2 class="font-serif text-xl sm:text-2xl font-bold text-[#7C2D12]">यात्रा छायाचित्र दीर्घा (अधिकतम 12)</h2>
+                    </div>
+                    <span id="galleryCountBadge" class="text-xs sm:text-sm font-bold text-[#C2410C] bg-amber-100 px-3 py-1 rounded-full">चयनित छायाचित्र: 0 / 12</span>
+                </div>
+
+                <p class="text-xs sm:text-sm text-amber-900/85 leading-relaxed">
+                    यहाँ आप अधिकतम 12 उच्च गुणवत्ता के पासपोर्ट आकार छायाचित्र जोड़ सकते हैं और प्रत्येक छायाचित्र के नीचे उसका विवरण लिख सकते हैं। कम छायाचित्र होने पर स्थान स्वतः संतुलित हो जाएगा।
+                </p>
+
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <label for="galleryPhotoInput" class="touch-btn cursor-pointer inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-sm sm:text-base shadow-sm transition active:scale-95">
+                        <span>📷</span>
+                        <span>छायाचित्र अपलोड करें (अधिकतम 12)</span>
+                    </label>
+                    <input type="file" id="galleryPhotoInput" accept="image/*" multiple class="hidden" onchange="handleGalleryUpload(event)" />
+
+                    <button type="button" id="clearAllGalleryBtn" onclick="clearAllGalleryPhotos()" class="touch-btn hidden inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-red-100 hover:bg-red-200 text-red-800 font-bold text-sm transition">
+                        <span>🗑️</span>
+                        <span>सभी छायाचित्र हटाएँ</span>
+                    </button>
+                </div>
+
+                <div id="galleryEditorGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+            </div>
+
+            <!-- कार्ड ङ: निचला परिचय एवं विवरण खंड (बाएँ पासपोर्ट फोटो + दाएँ खाली संपादन योग्य बक्सा) -->
+            <div class="bg-white rounded-3xl p-4 sm:p-6 sacred-border space-y-4">
+                <div class="flex items-center gap-2 border-b border-amber-100 pb-3">
+                    <span class="text-2xl">🪪</span>
+                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-[#7C2D12]">निचला परिचय एवं विवरण खंड</h2>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-stretch gap-4 bg-[#FFFBF2] border-2 border-amber-200 rounded-2xl p-4">
+                    <!-- बाईं ओर: पासपोर्ट आकार छायाचित्र -->
+                    <div class="flex flex-col items-center gap-2.5 shrink-0 sm:w-44">
+                        <div class="w-32 sm:w-36 passport-frame rounded-xl border-2 border-amber-400 shadow-sm flex items-center justify-center">
+                            <img id="bottomPhotoPreview" src="" alt="पासपोर्ट छायाचित्र" class="hidden w-full h-full" />
+                            <div id="bottomPhotoPlaceholder" class="text-center p-2 text-amber-800/80">
+                                <div class="text-3xl mb-1">🪪</div>
+                                <p class="text-xs font-semibold leading-tight">पासपोर्ट छायाचित्र</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center justify-center gap-1.5">
+                            <label for="bottomPhotoInput" class="touch-btn cursor-pointer inline-flex items-center gap-1 px-3 py-2 rounded-lg bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-xs shadow-sm transition active:scale-95">
+                                <span>📷</span>
+                                <span id="bottomPhotoBtnText">फोटो चुनें</span>
+                            </label>
+                            <input type="file" id="bottomPhotoInput" accept="image/*" class="hidden" onchange="handleBottomPhotoUpload(event)" />
+
+                            <button type="button" id="removeBottomPhotoBtn" onclick="removeBottomPhoto()" class="touch-btn hidden inline-flex items-center gap-1 px-2.5 py-2 rounded-lg bg-red-100 hover:bg-red-200 text-red-800 font-bold text-xs transition">
+                                <span>🗑️</span>
+                                <span>हटाएँ</span>
+                            </button>
+                        </div>
+
+                        <!-- त्वरित समायोजन नियंत्रण -->
+                        <div id="bottomPhotoControls" class="hidden w-full bg-white border border-amber-200 rounded-xl p-2 space-y-1.5 text-[11px]">
+                            <div class="grid grid-cols-2 gap-1">
+                                <button type="button" id="bpFitCover" onclick="updateBottomPhotoSetting('fitMode', 'cover')" class="py-1.5 px-1 rounded-lg font-bold bg-[#C2410C] text-white">पासपोर्ट भरें</button>
+                                <button type="button" id="bpFitContain" onclick="updateBottomPhotoSetting('fitMode', 'contain')" class="py-1.5 px-1 rounded-lg font-bold bg-amber-50 text-[#7C2D12]">पूरा फोटो</button>
+                            </div>
+                            <div class="grid grid-cols-3 gap-1">
+                                <button type="button" id="bpPosTop" onclick="updateBottomPhotoSetting('posY', 0)" class="py-1.5 rounded-lg font-bold bg-[#7C2D12] text-white">ऊपर</button>
+                                <button type="button" id="bpPosMid" onclick="updateBottomPhotoSetting('posY', 50)" class="py-1.5 rounded-lg font-bold bg-amber-50 text-[#7C2D12]">मध्य</button>
+                                <button type="button" id="bpPosBot" onclick="updateBottomPhotoSetting('posY', 100)" class="py-1.5 rounded-lg font-bold bg-amber-50 text-[#7C2D12]">नीचे</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- दाईं ओर: खाली संपादन योग्य बक्सा -->
+                    <div class="flex-1 flex flex-col">
+                        <label for="bottomRightTextInput" class="block text-sm font-bold text-[#7C2D12] mb-1.5">
+                            दाहिना विवरण बक्सा (संपादन योग्य)
+                        </label>
+                        <textarea id="bottomRightTextInput" rows="6" placeholder="यहाँ अपना नाम, संदेश, संपर्क अथवा कोई भी विवरण लिखें..."
+                            class="flex-1 w-full px-3.5 py-3 rounded-xl border-2 border-amber-200 bg-white text-base leading-relaxed text-[#291810] focus:outline-none focus:border-[#D97706] transition resize-y"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- नीचे का प्रमुख बटन -->
+            <div class="pt-1">
+                <button type="button" onclick="switchTab('preview')" class="touch-btn w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-[#7C2D12] to-[#C2410C] text-white font-bold text-lg sm:text-xl shadow-lg hover:shadow-xl transition active:scale-95 flex items-center justify-center gap-2">
+                    <span>📜</span>
+                    <span>तैयार लेख देखें एवं डाउनलोड करें</span>
+                    <span>➔</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== खंड 2: तैयार लेख देखें ==================== -->
+        <section id="sectionPreview" class="hidden space-y-6">
+
+            <!-- पी.एन.जी. डाउनलोड एवं साझा करने का पैनल -->
+            <div class="bg-white rounded-3xl p-4 sm:p-5 sacred-border space-y-4">
+                <h2 class="font-serif text-lg sm:text-xl font-bold text-[#7C2D12] text-center">
+                    पी.एन.जी. डाउनलोड एवं साझा करने के विकल्प
+                </h2>
+
+                <!-- जोड़ने का तरीका चयनकर्ता -->
+                <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3 space-y-2">
+                    <p class="text-xs sm:text-sm font-bold text-[#7C2D12] text-center">
+                        संयुक्त पी.एन.जी. में पृष्ठ जोड़ने का तरीका चुनें:
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <label class="touch-btn cursor-pointer flex items-center gap-2 bg-white border-2 border-amber-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-[#7C2D12]">
+                            <input type="radio" name="jointLayoutMode" value="sideBySide" checked class="w-4 h-4 accent-[#C2410C]">
+                            <span>बाएँ-दाएँ (साथ-साथ)</span>
+                        </label>
+                        <label class="touch-btn cursor-pointer flex items-center gap-2 bg-white border-2 border-amber-200 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold text-[#7C2D12]">
+                            <input type="radio" name="jointLayoutMode" value="vertical" class="w-4 h-4 accent-[#C2410C]">
+                            <span>ऊपर-नीचे (क्रमवार)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- दोनों पी.एन.जी. डाउनलोड बटन (सीधे गैलरी/डाउनलोड्स में) -->
+                <div class="grid grid-cols-1 gap-3">
+                    <button type="button" id="btnDownloadMobilePng" onclick="generateAndDownloadPng('mobile')" class="touch-btn w-full py-3.5 px-4 rounded-2xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-sm sm:text-base shadow-md transition active:scale-95 flex items-center justify-center gap-2">
+                        <span>🖼️</span>
+                        <span>पी.एन.जी. डाउनलोड करें (मोबाइल स्क्रीन 9:16)</span>
+                    </button>
+
+                    <button type="button" id="btnDownloadJointPng" onclick="generateAndDownloadPng('joint')" class="touch-btn w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-[#7C2D12] to-[#C2410C] hover:from-[#5C1F0A] hover:to-[#9A3412] text-white font-bold text-sm sm:text-base shadow-md transition active:scale-95 flex items-center justify-center gap-2">
+                        <span>📑</span>
+                        <span>संयुक्त पी.एन.जी. डाउनलोड करें (2 या अधिक पेज एक साथ जुड़े हुए)</span>
+                    </button>
+                </div>
+
+                <!-- तैयार चित्र पूर्वावलोकन एवं सीधा डाउनलोड बक्सा -->
+                <div id="pngResultBox" class="hidden bg-amber-50 border-2 border-[#D97706] rounded-2xl p-4 space-y-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="font-bold text-sm sm:text-base text-[#7C2D12]">
+                            ✅ तैयार चित्र पूर्वावलोकन एवं सीधा डाउनलोड
+                        </h3>
+                        <button type="button" onclick="closePngResultBox()" class="w-8 h-8 rounded-lg bg-amber-200 hover:bg-amber-300 text-[#7C2D12] font-bold">✕</button>
+                    </div>
+                    <p id="pngResultMeta" class="text-xs sm:text-sm text-amber-900 font-medium"></p>
+                    <div class="max-h-72 overflow-auto rounded-xl border border-amber-300 bg-white p-1.5 text-center">
+                        <img id="pngResultImg" src="" alt="तैयार संदेश चित्र" class="max-w-full h-auto mx-auto rounded-lg" />
+                    </div>
+                    <a id="pngResultDownloadLink" href="#" download="तीर्थ_यात्रा.png" class="touch-btn w-full py-3 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base shadow-sm flex items-center justify-center gap-2 no-underline">
+                        <span>⬇️</span>
+                        <span>गैलरी में पुनः डाउनलोड करें</span>
+                    </a>
+                </div>
+
+                <!-- पाठ साझा करने के बटन -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2 border-t border-amber-100">
+                    <button type="button" onclick="copyForWhatsApp()" class="touch-btn w-full py-3 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 flex items-center justify-center gap-1.5">
+                        <span>📋</span>
+                        <span>व्हाट्सएप हेतु लेख प्रतिलिपि बनाएँ</span>
+                    </button>
+                    <button type="button" onclick="copyForFacebook()" class="touch-btn w-full py-3 px-3 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 flex items-center justify-center gap-1.5">
+                        <span>📘</span>
+                        <span>फेसबुक हेतु लेख प्रतिलिपि बनाएँ</span>
+                    </button>
+                    <button type="button" onclick="shareDirectWhatsApp()" class="touch-btn w-full py-3 px-3 rounded-xl bg-green-700 hover:bg-green-800 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95 flex items-center justify-center gap-1.5">
+                        <span>💬</span>
+                        <span>सीधे व्हाट्सएप पर साझा करें</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- अंतिम लेख का जीवंत पूर्वावलोकन कार्ड -->
+            <article class="bg-[#FFFBF2] rounded-3xl p-4 sm:p-8 border-2 border-[#D97706] shadow-xl space-y-5 overflow-hidden">
+                <!-- 1. शीर्षक व मंगलाचरण मंत्र -->
+                <div class="text-center space-y-2 border-b-2 border-amber-200 pb-5 max-w-full overflow-hidden">
+                    <h2 id="previewTitle" class="font-serif text-xl sm:text-3xl font-bold text-[#7C2D12] max-w-full safe-wrap leading-snug">
+                        40 दिवसीय तीर्थ 2026-27
+                    </h2>
+                    <div id="previewMantras" class="text-sm sm:text-lg font-semibold text-[#C2410C] whitespace-pre-line max-w-full safe-wrap leading-relaxed"></div>
+                </div>
+
+                <!-- 2. यात्रा दिवस, दिनांक, मार्ग व कुल दूरी -->
+                <div id="previewMetaBox" class="bg-white rounded-2xl p-4 border border-amber-200 space-y-2 text-base sm:text-lg safe-wrap overflow-hidden"></div>
+
+                <!-- 3. दर्शन लाभ कैप्शन -->
+                <div id="previewDarshanCaptionBox" class="text-center py-1 max-w-full overflow-hidden">
+                    <p id="previewDarshanCaption" class="font-serif text-lg sm:text-2xl font-bold text-[#7C2D12] whitespace-pre-line safe-wrap"></p>
+                </div>
+
+                <!-- 4. दर्शन स्थलों की क्रमवार सूची -->
+                <div id="previewPlacesList" class="space-y-4"></div>
+
+                <!-- 5. पासपोर्ट आकार छायाचित्र दीर्घा -->
+                <div id="previewGallerySection" class="hidden space-y-3 pt-1">
+                    <div class="ornamental-divider"><span>❈</span></div>
+                    <div id="previewGalleryGrid" class="grid gap-3"></div>
+                </div>
+
+                <!-- 6. निचला परिचय एवं विवरण खंड -->
+                <div id="previewBottomSection" class="hidden pt-1 space-y-3">
+                    <div class="ornamental-divider"><span>❈</span></div>
+                    <div class="flex flex-row items-center gap-4 bg-white rounded-2xl p-4 border border-amber-200 overflow-hidden">
+                        <div id="previewBottomPhotoWrap" class="hidden w-24 sm:w-28 passport-frame rounded-xl border-2 border-amber-400 shrink-0">
+                            <img id="previewBottomPhotoImg" src="" alt="पासपोर्ट छायाचित्र" class="w-full h-full" />
+                        </div>
+                        <div id="previewBottomRightText" class="flex-1 text-base sm:text-lg font-semibold text-[#291810] whitespace-pre-line safe-wrap leading-relaxed"></div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- वापस संपादन बटन -->
+            <div class="flex justify-center">
+                <button type="button" onclick="switchTab('write')" class="touch-btn px-6 py-3 rounded-xl bg-amber-200 hover:bg-amber-300 text-[#7C2D12] font-bold text-base transition">
+                    ← लेख में सुधार करें
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== खंड 3: सहेजे गए दिन ==================== -->
+        <section id="sectionArchive" class="hidden space-y-5">
+            <!-- डाउनलोड एवं बैकअप व्यवस्था -->
+            <div class="bg-gradient-to-br from-amber-50 to-[#FFFBF2] rounded-3xl p-4 sm:p-6 sacred-border space-y-4">
+                <div class="flex items-center gap-2 border-b border-amber-200 pb-3">
+                    <span class="text-2xl">💾</span>
+                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-[#7C2D12]">
+                        संचिका डाउनलोड एवं बैकअप व्यवस्था
+                    </h2>
+                </div>
+                <p class="text-sm sm:text-base text-[#291810] leading-relaxed">
+                    “सभी दिनों सहित संचिका डाउनलोड करें” बटन दबाने पर आपके सभी सहेजे गए दिन, वर्तमान लेख और उच्च गुणवत्ता के छायाचित्र नई संचिका के भीतर ही सुरक्षित जुड़ जाते हैं।
+                </p>
+
+                <button type="button" onclick="downloadSelfContainedHtml()" class="touch-btn w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-[#7C2D12] to-[#C2410C] hover:from-[#5C1F0A] hover:to-[#9A3412] text-white font-bold text-base sm:text-lg shadow-md transition active:scale-95 flex items-center justify-center gap-2">
+                    <span>💾</span>
+                    <span>सभी दिनों सहित संचिका डाउनलोड करें</span>
+                </button>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                    <button type="button" onclick="downloadBackupJson()" class="touch-btn w-full py-3 px-4 rounded-xl bg-amber-100 hover:bg-amber-200 text-[#7C2D12] border border-amber-300 font-bold text-sm sm:text-base transition active:scale-95 flex items-center justify-center gap-2">
+                        <span>📤</span>
+                        <span>बैकअप फाइल सहेजें</span>
+                    </button>
+
+                    <label for="backupFileInput" class="touch-btn cursor-pointer w-full py-3 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border border-emerald-300 font-bold text-sm sm:text-base transition active:scale-95 flex items-center justify-center gap-2 text-center">
+                        <span>📥</span>
+                        <span>बैकअप / पुरानी फाइल जोड़ें</span>
+                    </label>
+                    <input type="file" id="backupFileInput" accept=".json,.html,.htm,text/plain" class="hidden" onchange="handleBackupFileImport(event)" />
+                </div>
+            </div>
+
+            <!-- सहेजे गए दिनों की सूची -->
+            <div class="bg-white rounded-3xl p-4 sm:p-6 sacred-border space-y-4">
+                <div class="flex items-center justify-between flex-wrap gap-2 border-b border-amber-100 pb-3">
+                    <h2 class="font-serif text-xl sm:text-2xl font-bold text-[#7C2D12]">
+                        🗂️ सहेजे गए यात्रा दिवस
+                    </h2>
+                    <button type="button" onclick="saveCurrentDayToArchive()" class="touch-btn px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold shadow-sm transition">
+                        📥 वर्तमान दिन सहेजें
+                    </button>
+                </div>
+
+                <div id="archiveListContainer" class="space-y-3"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- सूचना पट्टी (टोस्ट संदेश) -->
+    <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden max-w-[92vw] sm:max-w-md bg-[#431407] text-[#FEF3C7] px-5 py-3.5 rounded-2xl shadow-2xl border border-[#F59E0B] text-center font-semibold text-sm sm:text-base transition-all"></div>
+
+    <!-- नया दिन शुरू करने हेतु संवाद बॉक्स -->
+    <div id="newDayModal" class="fixed inset-0 z-50 hidden bg-black/50 flex items-center justify-center p-4">
+        <div class="bg-[#FFFBF2] rounded-3xl max-w-md w-full p-6 border-2 border-[#D97706] shadow-2xl space-y-4">
+            <h3 class="font-serif text-2xl font-bold text-[#7C2D12] text-center">
+                🌅 नया यात्रा दिवस शुरू करें?
+            </h3>
+            <p class="text-base text-[#291810] text-center leading-relaxed">
+                इससे आज के पड़ाव, दूरी, दर्शन स्थल और दीर्घा के छायाचित्र साफ हो जाएँगे तथा यात्रा दिवस संख्या आगे बढ़ जाएगी। आपका शीर्षक, मंत्र, दर्शन लाभ वाक्य, निचला पासपोर्ट फोटो और दाहिना विवरण सुरक्षित रहेगा।
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <button type="button" onclick="confirmStartNewDay(true)" class="touch-btn flex-1 py-3 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base transition">
+                    सहेजकर नया दिन शुरू करें
+                </button>
+                <button type="button" onclick="confirmStartNewDay(false)" class="touch-btn flex-1 py-3 px-4 rounded-xl bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-sm sm:text-base transition">
+                    सीधे नया दिन शुरू करें
+                </button>
+            </div>
+            <button type="button" onclick="closeNewDayModal()" class="touch-btn w-full py-2.5 px-4 rounded-xl bg-amber-100 hover:bg-amber-200 text-[#7C2D12] font-bold text-sm transition">
+                रद्द करें
+            </button>
+        </div>
+    </div>
+
+    <!-- सहेजे गए दिन को हटाने हेतु संवाद बॉक्स -->
+    <div id="deleteArchiveModal" class="fixed inset-0 z-50 hidden bg-black/50 flex items-center justify-center p-4">
+        <div class="bg-[#FFFBF2] rounded-3xl max-w-sm w-full p-6 border-2 border-red-400 shadow-2xl space-y-4 text-center">
+            <h3 class="font-serif text-xl font-bold text-red-800">
+                क्या आप इस सहेजे गए दिन को हटाना चाहते हैं?
+            </h3>
+            <p class="text-sm text-[#291810]">
+                हटाने के बाद यह प्रविष्टि पुनः प्राप्त नहीं की जा सकेगी।
+            </p>
+            <div class="flex gap-3 pt-2">
+                <button type="button" onclick="closeDeleteArchiveModal()" class="touch-btn flex-1 py-2.5 rounded-xl bg-amber-100 text-[#7C2D12] font-bold">
+                    नहीं, रहने दें
+                </button>
+                <button type="button" onclick="confirmDeleteArchiveItem()" class="touch-btn flex-1 py-2.5 rounded-xl bg-red-600 text-white font-bold">
+                    हाँ, हटाएँ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- संचिका के भीतर समाहित सुरक्षित डेटा -->
+    <script type="application/json" id="embeddedTeerthData">null</script>
+
+    <script>
+        (function () {
+            'use strict';
+
+            /* =========================================================================
+               स्थिरांक एवं मूल मान
+            ========================================================================= */
+            const DB_NAME = 'Teerth2026DB';
+            const DB_VERSION = 1;
+            const STORE_NAME = 'kvStore';
+
+            const LEGACY_DRAFT_KEY = 'teerth_2026_27_draft_v1';
+            const LEGACY_ARCHIVE_KEY = 'teerth_2026_27_archive_v1';
+            const LEGACY_PHOTO_KEY = 'teerth_2026_27_photo_v1';
+            const FALLBACK_STATE_KEY = 'teerth_2026_27_fallback_v3';
+
+            const HINDI_MONTHS = [
+                'जनवरी', 'फरवरी', 'मार्च', 'अप्रैल', 'मई', 'जून',
+                'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'
+            ];
+
+            const DEFAULT_TRIP_TITLE = '40 दिवसीय तीर्थ 2026-27';
+            const DEFAULT_TOP_MANTRAS = [
+                '🙏ॐ गं गणपतये नमः🙏',
+                '🙏हर हर महादेव🙏',
+                '🙏ॐ दुं दुर्गायै नमः🙏',
+                '🙏ॐ नमो भगवते वासुदेवाय नमः🙏'
+            ].join('\n');
+            const DEFAULT_DARSHAN_CAPTION = '“ईश्वर की अनुकंपा से आज दिन मुझे दर्शन लाभ मिला”';
+            const MAX_GALLERY_PHOTOS = 12;
+
+            /* =========================================================================
+               अवस्था (स्टेट)
+            ========================================================================= */
+            function createEmptyDraft() {
+                const now = new Date();
+                return {
+                    editingArchiveId: null,
+                    tripTitle: DEFAULT_TRIP_TITLE,
+                    topMantras: DEFAULT_TOP_MANTRAS,
+                    day: '1',
+                    includeDate: true,
+                    dateDay: now.getDate(),
+                    dateMonth: now.getMonth(),
+                    dateYear: now.getFullYear(),
+                    stops: ['', ''],
+                    km: '',
+                    darshanCaption: DEFAULT_DARSHAN_CAPTION,
+                    places: [{ id: Date.now(), name: '', details: '' }],
+                    galleryPhotos: []
+                };
+            }
+
+            let appState = createEmptyDraft();
+            let bottomProfile = {
+                dataUrl: '',
+                fitMode: 'cover',
+                posY: 0,
+                text: ''
+            };
+            let savedArchive = [];
+            let pendingDeleteArchiveId = null;
+            let toastTimer = null;
+            let saveDebounceTimer = null;
+            let lastGeneratedPngUrl = null;
+            let isInitialized = false;
+
+            /* =========================================================================
+               सुरक्षित संग्रहण प्रबंधक (IndexedDB + स्वचालित localStorage बैकअप)
+            ========================================================================= */
+            const StorageManager = {
+                db: null,
+                async init() {
+                    if (!window.indexedDB) return false;
+                    return new Promise((resolve) => {
+                        try {
+                            const req = window.indexedDB.open(DB_NAME, DB_VERSION);
+                            req.onupgradeneeded = (ev) => {
+                                const db = ev.target.result;
+                                if (!db.objectStoreNames.contains(STORE_NAME)) {
+                                    db.createObjectStore(STORE_NAME, { keyPath: 'key' });
+                                }
+                            };
+                            req.onsuccess = (ev) => {
+                                this.db = ev.target.result;
+                                resolve(true);
+                            };
+                            req.onerror = () => resolve(false);
+                        } catch (err) {
+                            resolve(false);
+                        }
+                    });
+                },
+                async get(key) {
+                    if (this.db) {
+                        const val = await new Promise((resolve) => {
+                            try {
+                                const tx = this.db.transaction(STORE_NAME, 'readonly');
+                                const req = tx.objectStore(STORE_NAME).get(key);
+                                req.onsuccess = () => resolve(req.result ? req.result.value : null);
+                                req.onerror = () => resolve(null);
+                            } catch (e) {
+                                resolve(null);
+                            }
+                        });
+                        if (val !== null && val !== undefined) return val;
+                    }
+                    try {
+                        const raw = window.localStorage.getItem(FALLBACK_STATE_KEY + '_' + key);
+                        return raw ? JSON.parse(raw) : null;
+                    } catch (e) {
+                        return null;
+                    }
+                },
+                async set(key, value) {
+                    let savedInIdb = false;
+                    if (this.db) {
+                        savedInIdb = await new Promise((resolve) => {
+                            try {
+                                const tx = this.db.transaction(STORE_NAME, 'readwrite');
+                                tx.objectStore(STORE_NAME).put({ key: key, value: value });
+                                tx.oncomplete = () => resolve(true);
+                                tx.onerror = () => resolve(false);
+                            } catch (e) {
+                                resolve(false);
+                            }
+                        });
+                    }
+                    if (!savedInIdb) {
+                        try {
+                            window.localStorage.setItem(FALLBACK_STATE_KEY + '_' + key, JSON.stringify(value));
+                            return true;
+                        } catch (e) {
+                            return false;
+                        }
+                    }
+                    return true;
+                }
+            };
+
+            /* =========================================================================
+               सहायक DOM फलन
+            ========================================================================= */
+            function byId(id) {
+                return document.getElementById(id);
+            }
+
+            function escapeHtml(str) {
+                return String(str || '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;');
+            }
+
+            function showToast(message) {
+                const box = byId('toastBox');
+                if (!box) return;
+                box.textContent = message;
+                box.classList.remove('hidden');
+                if (toastTimer) clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    box.classList.add('hidden');
+                }, 3600);
+            }
+
+            /* =========================================================================
+               डेटा मानकीकरण एवं एकीकरण
+            ========================================================================= */
+            function normalizePhotoItem(p, idx) {
+                if (!p || typeof p !== 'object') return null;
+                const url = p.dataUrl || p.src || p.rendered || '';
+                if (!url) return null;
+                let posY = 0;
+                if (typeof p.posY === 'number') posY = p.posY;
+                else if (typeof p.align === 'number') posY = p.align <= 30 ? 0 : (p.align >= 70 ? 100 : 50);
+                let zoom = 100;
+                if (typeof p.zoom === 'number') {
+                    zoom = p.zoom <= 3 ? Math.round(p.zoom * 100) : Math.round(p.zoom);
+                }
+                zoom = Math.max(100, Math.min(160, zoom));
+                return {
+                    id: p.id || (Date.now() + idx),
+                    dataUrl: url,
+                    fitMode: (p.fitMode === 'contain' || p.fit === 'contain') ? 'contain' : 'cover',
+                    posY: posY,
+                    zoom: zoom,
+                    caption: String(p.caption || '')
+                };
+            }
+
+            function normalizeDraft(raw) {
+                const base = createEmptyDraft();
+                const d = Object.assign(base, raw || {});
+                if (!Array.isArray(d.stops) || d.stops.length === 0) d.stops = ['', ''];
+                if (!Array.isArray(d.places) || d.places.length === 0) {
+                    d.places = [{ id: Date.now(), name: '', details: '' }];
+                }
+                d.galleryPhotos = Array.isArray(d.galleryPhotos)
+                    ? d.galleryPhotos.slice(0, MAX_GALLERY_PHOTOS).map(normalizePhotoItem).filter(Boolean)
+                    : [];
+                return d;
+            }
+
+            function normalizeBottomProfile(raw) {
+                if (!raw || typeof raw !== 'object') return;
+                const url = raw.dataUrl || raw.photoSrc || '';
+                if (url && !bottomProfile.dataUrl) bottomProfile.dataUrl = url;
+                if (raw.fitMode === 'contain' || raw.fit === 'contain') bottomProfile.fitMode = 'contain';
+                if (typeof raw.posY === 'number') bottomProfile.posY = raw.posY;
+                else if (typeof raw.align === 'number') bottomProfile.posY = raw.align <= 30 ? 0 : (raw.align >= 70 ? 100 : 50);
+                const txt = raw.text !== undefined ? raw.text : raw.footerNote;
+                if (txt && !bottomProfile.text) bottomProfile.text = String(txt);
+            }
+
+            function mergeArchiveList(incoming) {
+                if (!Array.isArray(incoming)) return 0;
+                const existingIds = new Set(savedArchive.map(item => String(item.id)));
+                let added = 0;
+                incoming.forEach((item, idx) => {
+                    if (!item || typeof item !== 'object' || !item.data) return;
+                    const id = item.id !== undefined ? Number(item.id) || (Date.now() + idx) : (Date.now() + idx);
+                    if (!existingIds.has(String(id))) {
+                        existingIds.add(String(id));
+                        savedArchive.push({
+                            id: id,
+                            savedAt: item.savedAt || new Date().toLocaleDateString('hi-IN'),
+                            data: normalizeDraft(item.data),
+                            bottomProfile: item.bottomProfile || item.profileSnapshot || null
+                        });
+                        added++;
+                    }
+                });
+                savedArchive.sort((a, b) => (Number(b.id) || 0) - (Number(a.id) || 0));
+                return added;
+            }
+
+            /* =========================================================================
+               प्रारंभीकरण (DOMContentLoaded / तुरंत सुरक्षित प्रारंभ)
+            ========================================================================= */
+            async function initApp() {
+                if (isInitialized) return;
+                isInitialized = true;
+
+                try {
+                    initDateSelectors();
+                    attachStaticListeners();
+                } catch (e) {}
+
+                try {
+                    await StorageManager.init();
+                    await loadAndMergeAllSources();
+                } catch (e) {}
+
+                try {
+                    syncInputsFromState();
+                    updateLiveHeader();
+                    renderStops();
+                    renderPlaces();
+                    renderGalleryEditor();
+                    renderBottomPhotoUI();
+                    renderArchiveList();
+                } catch (e) {}
+            }
+
+            async function loadAndMergeAllSources() {
+                let loadedDraft = null;
+
+                // 1. प्राथमिक IndexedDB / fallback से लोड करें
+                const storedDraft = await StorageManager.get('draft');
+                const storedProfile = await StorageManager.get('bottomProfile');
+                const storedArchive = await StorageManager.get('archive');
+
+                if (storedDraft) loadedDraft = normalizeDraft(storedDraft);
+                if (storedProfile) normalizeBottomProfile(storedProfile);
+                if (Array.isArray(storedArchive)) mergeArchiveList(storedArchive);
+
+                // 2. संचिका के भीतर समाहित JSON डेटा से लोड/मर्ज करें
+                try {
+                    const embNode = byId('embeddedTeerthData');
+                    if (embNode && embNode.textContent && embNode.textContent.trim() !== 'null') {
+                        const emb = JSON.parse(embNode.textContent.trim());
+                        if (emb && typeof emb === 'object') {
+                            if (Array.isArray(emb.archive)) mergeArchiveList(emb.archive);
+                            if (!loadedDraft && emb.draft) loadedDraft = normalizeDraft(emb.draft);
+                            if (emb.bottomProfile) normalizeBottomProfile(emb.bottomProfile);
+                            else if (emb.profile) normalizeBottomProfile(emb.profile);
+                        }
+                    }
+                } catch (e) {}
+
+                // 3. पुरानी localStorage कुंजियों से सुरक्षित माइग्रेशन
+                try {
+                    if (!loadedDraft) {
+                        const legDraft = window.localStorage.getItem(LEGACY_DRAFT_KEY);
+                        if (legDraft) loadedDraft = normalizeDraft(JSON.parse(legDraft));
+                    }
+                    const legArch = window.localStorage.getItem(LEGACY_ARCHIVE_KEY);
+                    if (legArch) mergeArchiveList(JSON.parse(legArch));
+                    if (!bottomProfile.dataUrl) {
+                        const legPhoto = window.localStorage.getItem(LEGACY_PHOTO_KEY);
+                        if (legPhoto) bottomProfile.dataUrl = legPhoto;
+                    }
+                } catch (e) {}
+
+                if (loadedDraft) appState = loadedDraft;
+
+                // मर्ज किए गए डेटा को IndexedDB में सुरक्षित करें
+                await persistAllNow();
+            }
+
+            function initDateSelectors() {
+                const daySel = byId('dateDaySelect');
+                const monthSel = byId('dateMonthSelect');
+                const yearSel = byId('dateYearSelect');
+                if (!daySel || !monthSel || !yearSel) return;
+
+                daySel.innerHTML = '';
+                for (let d = 1; d <= 31; d++) {
+                    const opt = document.createElement('option');
+                    opt.value = String(d);
+                    opt.textContent = String(d);
+                    daySel.appendChild(opt);
+                }
+
+                monthSel.innerHTML = '';
+                HINDI_MONTHS.forEach((m, idx) => {
+                    const opt = document.createElement('option');
+                    opt.value = String(idx);
+                    opt.textContent = m;
+                    monthSel.appendChild(opt);
+                });
+
+                yearSel.innerHTML = '';
+                const cy = new Date().getFullYear();
+                for (let y = cy - 1; y <= cy + 2; y++) {
+                    const opt = document.createElement('option');
+                    opt.value = String(y);
+                    opt.textContent = String(y);
+                    yearSel.appendChild(opt);
+                }
+            }
+
+            function scheduleAutoSave() {
+                const st = byId('autoSaveStatus');
+                if (st) st.textContent = 'सुरक्षित किया जा रहा है...';
+                if (saveDebounceTimer) clearTimeout(saveDebounceTimer);
+                saveDebounceTimer = setTimeout(async () => {
+                    await persistAllNow();
+                }, 250);
+            }
+
+            async function persistAllNow() {
+                const ok1 = await StorageManager.set('draft', appState);
+                const ok2 = await StorageManager.set('bottomProfile', bottomProfile);
+                await StorageManager.set('archive', savedArchive);
+                const st = byId('autoSaveStatus');
+                if (st) {
+                    st.textContent = (ok1 || ok2) ? 'अभी सुरक्षित किया गया ✓' : 'आपका लेख स्वतः सुरक्षित हो रहा है';
+                }
+            }
+
+            function syncInputsFromState() {
+                const setVal = (id, val) => { const el = byId(id); if (el) el.value = val; };
+                setVal('tripTitleInput', appState.tripTitle !== undefined ? appState.tripTitle : DEFAULT_TRIP_TITLE);
+                setVal('topMantrasInput', appState.topMantras !== undefined ? appState.topMantras : DEFAULT_TOP_MANTRAS);
+                setVal('dayInput', appState.day || '');
+                const chk = byId('includeDateCheck');
+                if (chk) chk.checked = appState.includeDate !== false;
+                setVal('dateDaySelect', String(appState.dateDay || new Date().getDate()));
+                setVal('dateMonthSelect', String(appState.dateMonth !== undefined ? appState.dateMonth : new Date().getMonth()));
+                setVal('dateYearSelect', String(appState.dateYear || new Date().getFullYear()));
+                setVal('kmInput', appState.km || '');
+                setVal('darshanCaptionInput', appState.darshanCaption !== undefined ? appState.darshanCaption : DEFAULT_DARSHAN_CAPTION);
+                setVal('bottomRightTextInput', bottomProfile.text || '');
+            }
+
+            function updateLiveHeader() {
+                const t = (appState.tripTitle || '').trim() || DEFAULT_TRIP_TITLE;
+                const m = (appState.topMantras || '').trim();
+                const ht = byId('headerTitle');
+                const hm = byId('headerMantras');
+                if (ht) ht.textContent = t;
+                document.title = t;
+                if (hm) {
+                    hm.textContent = m;
+                    hm.classList.toggle('hidden', !m);
+                }
+            }
+
+            function attachStaticListeners() {
+                const bind = (id, ev, fn) => {
+                    const el = byId(id);
+                    if (el) el.addEventListener(ev, fn);
+                };
+                bind('tripTitleInput', 'input', (e) => {
+                    appState.tripTitle = e.target.value;
+                    updateLiveHeader();
+                    scheduleAutoSave();
+                });
+                bind('topMantrasInput', 'input', (e) => {
+                    appState.topMantras = e.target.value;
+                    updateLiveHeader();
+                    scheduleAutoSave();
+                });
+                bind('dayInput', 'input', (e) => {
+                    appState.day = e.target.value;
+                    scheduleAutoSave();
+                });
+                bind('includeDateCheck', 'change', (e) => {
+                    appState.includeDate = e.target.checked;
+                    scheduleAutoSave();
+                });
+                bind('dateDaySelect', 'change', (e) => {
+                    appState.dateDay = parseInt(e.target.value, 10) || 1;
+                    scheduleAutoSave();
+                });
+                bind('dateMonthSelect', 'change', (e) => {
+                    appState.dateMonth = parseInt(e.target.value, 10) || 0;
+                    scheduleAutoSave();
+                });
+                bind('dateYearSelect', 'change', (e) => {
+                    appState.dateYear = parseInt(e.target.value, 10) || new Date().getFullYear();
+                    scheduleAutoSave();
+                });
+                bind('kmInput', 'input', (e) => {
+                    appState.km = e.target.value;
+                    scheduleAutoSave();
+                });
+                bind('darshanCaptionInput', 'input', (e) => {
+                    appState.darshanCaption = e.target.value;
+                    scheduleAutoSave();
+                });
+                bind('bottomRightTextInput', 'input', (e) => {
+                    bottomProfile.text = e.target.value;
+                    scheduleAutoSave();
+                });
+            }
+
+            /* =========================================================================
+               टैब नेविगेशन एवं रीसेट बटन
+            ========================================================================= */
+            function switchTab(tabName) {
+                const sections = {
+                    write: byId('sectionWrite'),
+                    preview: byId('sectionPreview'),
+                    archive: byId('sectionArchive')
+                };
+                const btns = {
+                    write: byId('tabBtnWrite'),
+                    preview: byId('tabBtnPreview'),
+                    archive: byId('tabBtnArchive')
+                };
+                const activeCls = 'touch-btn flex-1 py-2.5 px-2 sm:px-3 rounded-xl font-bold text-sm sm:text-base transition-all bg-[#C2410C] text-white shadow-md';
+                const idleCls = 'touch-btn flex-1 py-2.5 px-2 sm:px-3 rounded-xl font-bold text-sm sm:text-base transition-all bg-amber-100 text-[#7C2D12] hover:bg-amber-200';
+
+                Object.keys(sections).forEach((k) => {
+                    if (sections[k]) sections[k].classList.toggle('hidden', k !== tabName);
+                    if (btns[k]) btns[k].className = (k === tabName ? activeCls : idleCls) + (k === 'archive' ? ' relative' : '');
+                });
+
+                if (tabName === 'preview') renderPreview();
+                if (tabName === 'archive') renderArchiveList();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            function resetTripTitle() {
+                appState.tripTitle = DEFAULT_TRIP_TITLE;
+                const el = byId('tripTitleInput');
+                if (el) el.value = DEFAULT_TRIP_TITLE;
+                updateLiveHeader();
+                scheduleAutoSave();
+                showToast('मूल शीर्षक पुनः भर दिया गया है।');
+            }
+
+            function resetTopMantras() {
+                appState.topMantras = DEFAULT_TOP_MANTRAS;
+                const el = byId('topMantrasInput');
+                if (el) el.value = DEFAULT_TOP_MANTRAS;
+                updateLiveHeader();
+                scheduleAutoSave();
+                showToast('मूल मंगलाचरण मंत्र पुनः भर दिए गए हैं।');
+            }
+
+            function resetDarshanCaption() {
+                appState.darshanCaption = DEFAULT_DARSHAN_CAPTION;
+                const el = byId('darshanCaptionInput');
+                if (el) el.value = DEFAULT_DARSHAN_CAPTION;
+                scheduleAutoSave();
+                showToast('मूल वाक्य पुनः भर दिया गया है।');
+            }
+
+            /* =========================================================================
+               यात्रा मार्ग (पड़ाव)
+            ========================================================================= */
+            function renderStops() {
+                const container = byId('stopsContainer');
+                if (!container) return;
+                container.innerHTML = '';
+
+                appState.stops.forEach((val, idx) => {
+                    let ph = `स्थान ${idx + 1} का नाम लिखें`;
+                    if (idx === 0) ph = 'स्थान 1: शुरुआत स्थान (जैसे: नाथद्वारा)';
+                    else if (idx === appState.stops.length - 1) ph = `स्थान ${idx + 1}: पहुँच स्थान (जैसे: उज्जैन)`;
+
+                    const row = document.createElement('div');
+                    row.className = 'flex items-center gap-2';
+
+                    const badge = document.createElement('span');
+                    badge.className = 'w-8 h-11 flex items-center justify-center rounded-xl bg-amber-100 text-[#7C2D12] font-bold text-sm shrink-0';
+                    badge.textContent = String(idx + 1);
+
+                    const inp = document.createElement('input');
+                    inp.type = 'text';
+                    inp.value = val || '';
+                    inp.placeholder = ph;
+                    inp.className = 'flex-1 min-w-0 px-3.5 py-2.5 rounded-xl border-2 border-amber-200 bg-[#FFFBF2] text-base font-medium focus:outline-none focus:border-[#D97706] transition';
+                    inp.addEventListener('input', (e) => {
+                        appState.stops[idx] = e.target.value;
+                        scheduleAutoSave();
+                    });
+
+                    const ctrls = document.createElement('div');
+                    ctrls.className = 'flex items-center gap-1 shrink-0';
+
+                    const mkBtn = (txt, disabled, cls, fn) => {
+                        const b = document.createElement('button');
+                        b.type = 'button';
+                        b.textContent = txt;
+                        b.disabled = disabled;
+                        b.className = 'w-9 h-11 rounded-xl font-bold text-base transition ' + (disabled ? 'bg-gray-100 text-gray-300 cursor-not-allowed' : cls);
+                        b.onclick = fn;
+                        return b;
+                    };
+
+                    ctrls.appendChild(mkBtn('↑', idx === 0, 'bg-amber-100 hover:bg-amber-200 text-[#7C2D12]', () => moveStop(idx, -1)));
+                    ctrls.appendChild(mkBtn('↓', idx === appState.stops.length - 1, 'bg-amber-100 hover:bg-amber-200 text-[#7C2D12]', () => moveStop(idx, 1)));
+                    ctrls.appendChild(mkBtn('✕', appState.stops.length <= 1, 'bg-red-100 hover:bg-red-200 text-red-700', () => removeStop(idx)));
+
+                    row.appendChild(badge);
+                    row.appendChild(inp);
+                    row.appendChild(ctrls);
+                    container.appendChild(row);
+                });
+            }
+
+            function addStop() {
+                appState.stops.push('');
+                scheduleAutoSave();
+                renderStops();
+            }
+
+            function moveStop(idx, dir) {
+                const t = idx + dir;
+                if (t < 0 || t >= appState.stops.length) return;
+                const tmp = appState.stops[idx];
+                appState.stops[idx] = appState.stops[t];
+                appState.stops[t] = tmp;
+                scheduleAutoSave();
+                renderStops();
+            }
+
+            function removeStop(idx) {
+                if (appState.stops.length <= 1) return;
+                appState.stops.splice(idx, 1);
+                scheduleAutoSave();
+                renderStops();
+            }
+
+            /* =========================================================================
+               दर्शन स्थल एवं जेमिनी द्वारा स्वतः जानकारी
+            ========================================================================= */
+            function renderPlaces() {
+                const container = byId('placesContainer');
+                if (!container) return;
+                container.innerHTML = '';
+
+                appState.places.forEach((place, idx) => {
+                    const card = document.createElement('div');
+                    card.className = 'bg-[#FFFBF2] rounded-2xl p-4 border-2 border-amber-200 space-y-3';
+
+                    const top = document.createElement('div');
+                    top.className = 'flex items-center justify-between gap-2';
+
+                    const lbl = document.createElement('span');
+                    lbl.className = 'font-bold text-base text-[#7C2D12] bg-amber-100 px-3 py-1 rounded-lg';
+                    lbl.textContent = `दर्शन स्थल ${idx + 1}`;
+
+                    const ctrls = document.createElement('div');
+                    ctrls.className = 'flex items-center gap-1.5';
+                    const mkBtn = (txt, disabled, cls, fn) => {
+                        const b = document.createElement('button');
+                        b.type = 'button';
+                        b.textContent = txt;
+                        b.disabled = disabled;
+                        b.className = 'w-9 h-9 rounded-xl font-bold transition ' + (disabled ? 'bg-gray-100 text-gray-300 cursor-not-allowed' : cls);
+                        b.onclick = fn;
+                        return b;
+                    };
+                    ctrls.appendChild(mkBtn('↑', idx === 0, 'bg-amber-100 hover:bg-amber-200 text-[#7C2D12]', () => movePlace(idx, -1)));
+                    ctrls.appendChild(mkBtn('↓', idx === appState.places.length - 1, 'bg-amber-100 hover:bg-amber-200 text-[#7C2D12]', () => movePlace(idx, 1)));
+                    ctrls.appendChild(mkBtn('✕', appState.places.length <= 1, 'bg-red-100 hover:bg-red-200 text-red-700', () => removePlace(idx)));
+
+                    top.appendChild(lbl);
+                    top.appendChild(ctrls);
+
+                    const nameInp = document.createElement('input');
+                    nameInp.type = 'text';
+                    nameInp.value = place.name || '';
+                    nameInp.placeholder = 'मंदिर अथवा दर्शन स्थल का नाम लिखें, जैसे: श्री महाकालेश्वर ज्योतिर्लिंग, उज्जैन';
+                    nameInp.className = 'w-full px-4 py-3 rounded-xl border-2 border-amber-200 bg-white text-base font-semibold text-[#291810] focus:outline-none focus:border-[#D97706] transition';
+                    nameInp.addEventListener('input', (e) => {
+                        appState.places[idx].name = e.target.value;
+                        scheduleAutoSave();
+                    });
+
+                    const aiBtn = document.createElement('button');
+                    aiBtn.type = 'button';
+                    aiBtn.id = `aiBtn_${idx}`;
+                    aiBtn.className = 'touch-btn w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#C2410C] to-[#D97706] hover:from-[#9A3412] hover:to-[#B45309] text-white font-bold text-sm sm:text-base shadow-sm transition active:scale-95 flex items-center justify-center gap-2';
+                    aiBtn.innerHTML = '<span>✨ धार्मिक व ऐतिहासिक जानकारी स्वतः भरें</span>';
+                    aiBtn.onclick = () => fetchPlaceDetailsWithGemini(idx);
+
+                    const detailsArea = document.createElement('textarea');
+                    detailsArea.id = `placeDetails_${idx}`;
+                    detailsArea.rows = 6;
+                    detailsArea.value = place.details || '';
+                    detailsArea.placeholder = 'यहाँ इस स्थान का धार्मिक महत्व, ऐतिहासिक महत्व और विशेष जानकारियाँ स्वतः भरें अथवा स्वयं लिखें...';
+                    detailsArea.className = 'w-full px-4 py-3 rounded-xl border-2 border-amber-200 bg-white text-base leading-relaxed text-[#291810] focus:outline-none focus:border-[#D97706] transition';
+                    detailsArea.addEventListener('input', (e) => {
+                        appState.places[idx].details = e.target.value;
+                        scheduleAutoSave();
+                    });
+
+                    card.appendChild(top);
+                    card.appendChild(nameInp);
+                    card.appendChild(aiBtn);
+                    card.appendChild(detailsArea);
+                    container.appendChild(card);
+                });
+            }
+
+            function addPlace() {
+                appState.places.push({ id: Date.now() + Math.random(), name: '', details: '' });
+                scheduleAutoSave();
+                renderPlaces();
+            }
+
+            function movePlace(idx, dir) {
+                const t = idx + dir;
+                if (t < 0 || t >= appState.places.length) return;
+                const tmp = appState.places[idx];
+                appState.places[idx] = appState.places[t];
+                appState.places[t] = tmp;
+                scheduleAutoSave();
+                renderPlaces();
+            }
+
+            function removePlace(idx) {
+                if (appState.places.length <= 1) return;
+                appState.places.splice(idx, 1);
+                scheduleAutoSave();
+                renderPlaces();
+            }
+
+            async function fetchPlaceDetailsWithGemini(idx) {
+                const place = appState.places[idx];
+                if (!place) return;
+                const placeName = (place.name || '').trim();
+                if (!placeName) {
+                    showToast('कृपया पहले मंदिर अथवा दर्शन स्थल का नाम लिखें।');
+                    return;
+                }
+
+                const btn = byId(`aiBtn_${idx}`);
+                const ta = byId(`placeDetails_${idx}`);
+                if (!btn || !ta) return;
+
+                btn.disabled = true;
+                btn.innerHTML = '<span class="spinner"></span><span>जानकारी तैयार की जा रही है...</span>';
+
+                const systemPrompt = `आप भारतीय तीर्थ स्थलों, मंदिरों, धार्मिक परंपराओं और इतिहास के प्रकांड विद्वान हैं।
+कठोर नियम:
+1. पूरा उत्तर केवल शुद्ध हिंदी (देवनागरी लिपि) में ही लिखें। एक भी अंग्रेजी अक्षर या शब्द का प्रयोग न करें।
+2. उत्तर को निम्नलिखित तीन बिंदुओं में स्पष्ट, प्रामाणिक और श्रद्धामय भाषा में व्यवस्थित करें:
+• धार्मिक महत्व:
+• ऐतिहासिक महत्व:
+• विशेष जानकारियाँ:
+3. किसी भी प्रकार का मार्कडाउन स्टार (** या ##) न लगाएँ।
+4. यदि प्रामाणिक जानकारी उपलब्ध न हो, तो केवल "जानकारी उपलब्ध नहीं" लिखें।`;
+
+                const userQuery = `कृपया "${placeName}" के बारे में विस्तृत धार्मिक महत्व, ऐतिहासिक महत्व और विशेष जानकारियाँ शुद्ध हिंदी में लिखें।`;
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+                const payload = {
+                    contents: [{ parts: [{ text: userQuery }] }],
+                    systemInstruction: { parts: [{ text: systemPrompt }] }
+                };
+
+                const delays = [1000, 2000, 4000];
+                let fetchedText = null;
+
+                for (let attempt = 0; attempt <= delays.length; attempt++) {
+                    try {
+                        const res = await fetch(apiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+                        if (!res.ok) throw new Error('HTTP_' + res.status);
+                        const data = await res.json();
+                        const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+                        if (txt && txt.trim().length > 15 && !txt.trim().startsWith('जानकारी उपलब्ध नहीं')) {
+                            fetchedText = txt.replace(/\*\*/g, '').replace(/##+/g, '').trim();
+                            break;
+                        }
+                        break;
+                    } catch (err) {
+                        if (attempt < delays.length) {
+                            await new Promise(r => setTimeout(r, delays[attempt]));
+                        }
+                    }
+                }
+
+                btn.disabled = false;
+                btn.innerHTML = '<span>✨ धार्मिक व ऐतिहासिक जानकारी स्वतः भरें</span>';
+
+                if (fetchedText) {
+                    appState.places[idx].details = fetchedText;
+                    ta.value = fetchedText;
+                    scheduleAutoSave();
+                    showToast('जानकारी सफलतापूर्वक भर दी गई है।');
+                } else {
+                    showToast('इस स्थान की जानकारी स्वतः उपलब्ध नहीं हो सकी। कृपया स्वयं लिखें।');
+                    ta.focus();
+                }
+            }
+
+            /* =========================================================================
+               उच्च गुणवत्ता छायाचित्र प्रसंस्करण (शून्य धुंधलापन)
+            ========================================================================= */
+            function decodeFileToHighQualityDataUrl(file, maxSide, quality) {
+                return new Promise((resolve) => {
+                    const renderImg = (img, cleanupUrl) => {
+                        try {
+                            let w = img.naturalWidth || img.width;
+                            let h = img.naturalHeight || img.height;
+                            if (!w || !h) {
+                                if (cleanupUrl) URL.revokeObjectURL(cleanupUrl);
+                                resolve(null);
+                                return;
+                            }
+                            if (w > maxSide || h > maxSide) {
+                                if (w >= h) {
+                                    h = Math.round((h * maxSide) / w);
+                                    w = maxSide;
+                                } else {
+                                    w = Math.round((w * maxSide) / h);
+                                    h = maxSide;
+                                }
+                            }
+                            const c = document.createElement('canvas');
+                            c.width = w;
+                            c.height = h;
+                            const ctx = c.getContext('2d');
+                            ctx.imageSmoothingEnabled = true;
+                            ctx.imageSmoothingQuality = 'high';
+                            ctx.fillStyle = '#FFFFFF';
+                            ctx.fillRect(0, 0, w, h);
+                            ctx.drawImage(img, 0, 0, w, h);
+                            const out = c.toDataURL('image/jpeg', quality);
+                            if (cleanupUrl) URL.revokeObjectURL(cleanupUrl);
+                            resolve(out);
+                        } catch (e) {
+                            if (cleanupUrl) URL.revokeObjectURL(cleanupUrl);
+                            resolve(null);
+                        }
+                    };
+
+                    try {
+                        const reader = new FileReader();
+                        reader.onload = (ev) => {
+                            const img = new Image();
+                            img.onload = () => renderImg(img, null);
+                            img.onerror = () => {
+                                try {
+                                    const objUrl = URL.createObjectURL(file);
+                                    const img2 = new Image();
+                                    img2.onload = () => renderImg(img2, objUrl);
+                                    img2.onerror = () => { URL.revokeObjectURL(objUrl); resolve(null); };
+                                    img2.src = objUrl;
+                                } catch (e) { resolve(null); }
+                            };
+                            img.src = ev.target.result;
+                        };
+                        reader.onerror = () => resolve(null);
+                        reader.readAsDataURL(file);
+                    } catch (e) {
+                        resolve(null);
+                    }
+                });
+            }
+
+            function applyPassportImgStyle(imgEl, fitMode, posY, zoom) {
+                if (!imgEl) return;
+                const z = (Number(zoom) || 100) / 100;
+                const py = typeof posY === 'number' ? posY : 0;
+                imgEl.style.objectFit = fitMode === 'contain' ? 'contain' : 'cover';
+                imgEl.style.objectPosition = `50% ${py}%`;
+                imgEl.style.transformOrigin = `50% ${py}%`;
+                imgEl.style.transform = `scale(${z})`;
+            }
+
+            /* =========================================================================
+               12 पासपोर्ट छायाचित्र दीर्घा
+            ========================================================================= */
+            async function handleGalleryUpload(event) {
+                const inputEl = event && event.target;
+                const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
+                if (inputEl) inputEl.value = '';
+                if (files.length === 0) return;
+
+                const remaining = MAX_GALLERY_PHOTOS - appState.galleryPhotos.length;
+                if (remaining <= 0) {
+                    showToast('अधिकतम 12 छायाचित्र पहले ही जोड़े जा चुके हैं।');
+                    return;
+                }
+
+                const list = files.slice(0, remaining);
+                showToast(`छायाचित्र अपलोड हो रहे हैं (0 / ${list.length})...`);
+
+                let addedCount = 0;
+                for (let i = 0; i < list.length; i++) {
+                    const dataUrl = await decodeFileToHighQualityDataUrl(list[i], 1400, 0.92);
+                    if (dataUrl) {
+                        appState.galleryPhotos.push({
+                            id: Date.now() + Math.random(),
+                            dataUrl: dataUrl,
+                            fitMode: 'cover',
+                            posY: 0,
+                            zoom: 100,
+                            caption: ''
+                        });
+                        addedCount++;
+                        showToast(`छायाचित्र अपलोड हो रहे हैं (${addedCount} / ${list.length})...`);
+                    }
+                }
+
+                await persistAllNow();
+                renderGalleryEditor();
+                if (addedCount > 0) {
+                    showToast(`${addedCount} उच्च गुणवत्ता छायाचित्र सफलतापूर्वक जुड़ गए हैं।`);
+                } else {
+                    showToast('छायाचित्र पढ़ने में समस्या आई। कृपया पुनः प्रयास करें।');
+                }
+            }
+
+            function updateGalleryPhoto(idx, key, val) {
+                const item = appState.galleryPhotos[idx];
+                if (!item) return;
+                item[key] = val;
+                scheduleAutoSave();
+
+                const imgEl = byId(`galImg_${idx}`);
+                if (imgEl) applyPassportImgStyle(imgEl, item.fitMode, item.posY, item.zoom);
+
+                if (key === 'zoom') {
+                    const lbl = byId(`galZoomLbl_${idx}`);
+                    if (lbl) lbl.textContent = `${val}%`;
+                } else {
+                    renderGalleryEditor();
+                }
+            }
+
+            function moveGalleryPhoto(idx, dir) {
+                const t = idx + dir;
+                if (t < 0 || t >= appState.galleryPhotos.length) return;
+                const tmp = appState.galleryPhotos[idx];
+                appState.galleryPhotos[idx] = appState.galleryPhotos[t];
+                appState.galleryPhotos[t] = tmp;
+                scheduleAutoSave();
+                renderGalleryEditor();
+            }
+
+            function removeGalleryPhoto(idx) {
+                appState.galleryPhotos.splice(idx, 1);
+                scheduleAutoSave();
+                renderGalleryEditor();
+            }
+
+            function clearAllGalleryPhotos() {
+                appState.galleryPhotos = [];
+                scheduleAutoSave();
+                renderGalleryEditor();
+                showToast('सभी छायाचित्र हटा दिए गए हैं।');
+            }
+
+            function renderGalleryEditor() {
+                const grid = byId('galleryEditorGrid');
+                const badge = byId('galleryCountBadge');
+                const clearBtn = byId('clearAllGalleryBtn');
+                if (!grid) return;
+
+                const count = appState.galleryPhotos.length;
+                if (badge) badge.textContent = `चयनित छायाचित्र: ${count} / 12`;
+                if (clearBtn) clearBtn.classList.toggle('hidden', count === 0);
+
+                grid.innerHTML = '';
+
+                appState.galleryPhotos.forEach((ph, idx) => {
+                    const card = document.createElement('div');
+                    card.className = 'bg-[#FFFBF2] border-2 border-amber-300 rounded-2xl p-3 flex flex-col gap-2.5';
+
+                    const frame = document.createElement('div');
+                    frame.className = 'w-full max-w-[180px] mx-auto passport-frame rounded-xl border-2 border-amber-400 shadow-xs';
+                    const img = document.createElement('img');
+                    img.id = `galImg_${idx}`;
+                    img.src = ph.dataUrl;
+                    img.alt = `छायाचित्र ${idx + 1}`;
+                    img.className = 'w-full h-full';
+                    applyPassportImgStyle(img, ph.fitMode, ph.posY, ph.zoom);
+
+                    const num = document.createElement('span');
+                    num.className = 'absolute top-1.5 left-1.5 bg-[#7C2D12]/90 text-[#FEF3C7] text-xs font-bold px-2 py-0.5 rounded-md';
+                    num.textContent = String(idx + 1);
+                    frame.appendChild(img);
+                    frame.appendChild(num);
+
+                    // क्रम एवं हटाना
+                    const navRow = document.createElement('div');
+                    navRow.className = 'flex items-center gap-1.5';
+                    const mkNav = (txt, disabled, cls, fn) => {
+                        const b = document.createElement('button');
+                        b.type = 'button';
+                        b.textContent = txt;
+                        b.disabled = disabled;
+                        b.className = 'py-1.5 rounded-lg text-xs font-bold ' + (disabled ? 'bg-gray-100 text-gray-300' : cls);
+                        b.onclick = fn;
+                        return b;
+                    };
+                    const bL = mkNav('←', idx === 0, 'bg-amber-100 hover:bg-amber-200 text-[#7C2D12]', () => moveGalleryPhoto(idx, -1));
+                    bL.classList.add('flex-1');
+                    const bR = mkNav('→', idx === count - 1, 'bg-amber-100 hover:bg-amber-200 text-[#7C2D12]', () => moveGalleryPhoto(idx, 1));
+                    bR.classList.add('flex-1');
+                    const bD = mkNav('🗑️', false, 'bg-red-100 hover:bg-red-200 text-red-700 px-3', () => removeGalleryPhoto(idx));
+                    navRow.appendChild(bL);
+                    navRow.appendChild(bR);
+                    navRow.appendChild(bD);
+
+                    // समायोजन नियंत्रण
+                    const ctrls = document.createElement('div');
+                    ctrls.className = 'bg-white border border-amber-200 rounded-xl p-2 space-y-1.5 text-[11px]';
+
+                    const fitRow = document.createElement('div');
+                    fitRow.className = 'grid grid-cols-2 gap-1';
+                    const btnCov = document.createElement('button');
+                    btnCov.type = 'button';
+                    btnCov.textContent = 'पासपोर्ट भरें';
+                    btnCov.className = 'py-1 rounded-lg font-bold ' + (ph.fitMode !== 'contain' ? 'bg-[#C2410C] text-white' : 'bg-amber-50 text-[#7C2D12]');
+                    btnCov.onclick = () => updateGalleryPhoto(idx, 'fitMode', 'cover');
+
+                    const btnCon = document.createElement('button');
+                    btnCon.type = 'button';
+                    btnCon.textContent = 'पूरा फोटो';
+                    btnCon.className = 'py-1 rounded-lg font-bold ' + (ph.fitMode === 'contain' ? 'bg-[#C2410C] text-white' : 'bg-amber-50 text-[#7C2D12]');
+                    btnCon.onclick = () => updateGalleryPhoto(idx, 'fitMode', 'contain');
+                    fitRow.appendChild(btnCov);
+                    fitRow.appendChild(btnCon);
+
+                    const posRow = document.createElement('div');
+                    posRow.className = 'grid grid-cols-3 gap-1';
+                    [['ऊपर', 0], ['मध्य', 50], ['नीचे', 100]].forEach(([label, val]) => {
+                        const b = document.createElement('button');
+                        b.type = 'button';
+                        b.textContent = label;
+                        b.className = 'py-1 rounded-lg font-bold ' + (ph.posY === val ? 'bg-[#7C2D12] text-white' : 'bg-amber-50 text-[#7C2D12]');
+                        b.onclick = () => updateGalleryPhoto(idx, 'posY', val);
+                        posRow.appendChild(b);
+                    });
+
+                    const zoomWrap = document.createElement('div');
+                    zoomWrap.className = 'space-y-0.5';
+                    zoomWrap.innerHTML = `<div class="flex justify-between font-bold text-[#7C2D12]"><span>आकार</span><span id="galZoomLbl_${idx}">${ph.zoom || 100}%</span></div>`;
+                    const slider = document.createElement('input');
+                    slider.type = 'range';
+                    slider.min = '100';
+                    slider.max = '160';
+                    slider.step = '5';
+                    slider.value = String(ph.zoom || 100);
+                    slider.className = 'w-full accent-[#C2410C]';
+                    slider.oninput = (e) => updateGalleryPhoto(idx, 'zoom', parseInt(e.target.value, 10));
+                    zoomWrap.appendChild(slider);
+
+                    ctrls.appendChild(fitRow);
+                    ctrls.appendChild(posRow);
+                    ctrls.appendChild(zoomWrap);
+
+                    // प्रत्येक छायाचित्र के नीचे संपादन योग्य विवरण
+                    const capInp = document.createElement('textarea');
+                    capInp.rows = 2;
+                    capInp.value = ph.caption || '';
+                    capInp.placeholder = 'इस छायाचित्र का विवरण लिखें...';
+                    capInp.className = 'w-full px-2.5 py-2 rounded-xl border-2 border-amber-200 bg-white text-xs sm:text-sm text-[#291810] leading-snug focus:outline-none focus:border-[#D97706] transition resize-y';
+                    capInp.addEventListener('input', (e) => {
+                        appState.galleryPhotos[idx].caption = e.target.value;
+                        scheduleAutoSave();
+                    });
+
+                    card.appendChild(frame);
+                    card.appendChild(navRow);
+                    card.appendChild(ctrls);
+                    card.appendChild(capInp);
+                    grid.appendChild(card);
+                });
+
+                if (count < MAX_GALLERY_PHOTOS) {
+                    const addCard = document.createElement('label');
+                    addCard.htmlFor = 'galleryPhotoInput';
+                    addCard.className = 'cursor-pointer bg-amber-50/70 hover:bg-amber-100/80 border-2 border-dashed border-amber-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center gap-2 min-h-[160px] transition';
+                    addCard.innerHTML = '<span class="text-4xl text-[#C2410C]">＋</span><span class="text-sm font-bold text-[#7C2D12]">नया छायाचित्र जोड़ें</span>';
+                    grid.appendChild(addCard);
+                }
+            }
+
+            /* =========================================================================
+               निचला बायाँ पासपोर्ट छायाचित्र
+            ========================================================================= */
+            async function handleBottomPhotoUpload(event) {
+                const inputEl = event && event.target;
+                const file = inputEl && inputEl.files ? inputEl.files[0] : null;
+                if (inputEl) inputEl.value = '';
+                if (!file) return;
+
+                showToast('पासपोर्ट छायाचित्र तैयार हो रहा है...');
+                const dataUrl = await decodeFileToHighQualityDataUrl(file, 1200, 0.92);
+                if (!dataUrl) {
+                    showToast('छायाचित्र पढ़ने में समस्या आई। कृपया पुनः प्रयास करें।');
+                    return;
+                }
+                bottomProfile.dataUrl = dataUrl;
+                bottomProfile.fitMode = 'cover';
+                bottomProfile.posY = 0;
+                await persistAllNow();
+                renderBottomPhotoUI();
+                showToast('निचला पासपोर्ट छायाचित्र सुरक्षित कर लिया गया है।');
+            }
+
+            function updateBottomPhotoSetting(key, val) {
+                bottomProfile[key] = val;
+                scheduleAutoSave();
+                renderBottomPhotoUI();
+            }
+
+            async function removeBottomPhoto() {
+                bottomProfile.dataUrl = '';
+                await persistAllNow();
+                renderBottomPhotoUI();
+                showToast('निचला पासपोर्ट छायाचित्र हटा दिया गया है।');
+            }
+
+            function renderBottomPhotoUI() {
+                const img = byId('bottomPhotoPreview');
+                const ph = byId('bottomPhotoPlaceholder');
+                const btnTxt = byId('bottomPhotoBtnText');
+                const remBtn = byId('removeBottomPhotoBtn');
+                const ctrl = byId('bottomPhotoControls');
+                if (!img || !ph) return;
+
+                if (bottomProfile.dataUrl) {
+                    img.src = bottomProfile.dataUrl;
+                    applyPassportImgStyle(img, bottomProfile.fitMode, bottomProfile.posY, 100);
+                    img.classList.remove('hidden');
+                    ph.classList.add('hidden');
+                    if (btnTxt) btnTxt.textContent = 'फोटो बदलें';
+                    if (remBtn) remBtn.classList.remove('hidden');
+                    if (ctrl) ctrl.classList.remove('hidden');
+
+                    const act = 'py-1.5 px-1 rounded-lg font-bold bg-[#C2410C] text-white';
+                    const idl = 'py-1.5 px-1 rounded-lg font-bold bg-amber-50 text-[#7C2D12]';
+                    const actP = 'py-1.5 rounded-lg font-bold bg-[#7C2D12] text-white';
+                    const idlP = 'py-1.5 rounded-lg font-bold bg-amber-50 text-[#7C2D12]';
+
+                    const fc = byId('bpFitCover'); if (fc) fc.className = bottomProfile.fitMode !== 'contain' ? act : idl;
+                    const fn = byId('bpFitContain'); if (fn) fn.className = bottomProfile.fitMode === 'contain' ? act : idl;
+                    const pt = byId('bpPosTop'); if (pt) pt.className = bottomProfile.posY === 0 ? actP : idlP;
+                    const pm = byId('bpPosMid'); if (pm) pm.className = bottomProfile.posY === 50 ? actP : idlP;
+                    const pb = byId('bpPosBot'); if (pb) pb.className = bottomProfile.posY === 100 ? actP : idlP;
+                } else {
+                    img.src = '';
+                    img.classList.add('hidden');
+                    ph.classList.remove('hidden');
+                    if (btnTxt) btnTxt.textContent = 'फोटो चुनें';
+                    if (remBtn) remBtn.classList.add('hidden');
+                    if (ctrl) ctrl.classList.add('hidden');
+                }
+            }
+
+            /* =========================================================================
+               पूर्वावलोकन एवं पाठ प्रतिलिपि
+            ========================================================================= */
+            function getFormattedDateHindi(st = appState) {
+                if (st.includeDate === false) return '';
+                const d = st.dateDay || new Date().getDate();
+                const m = HINDI_MONTHS[st.dateMonth !== undefined ? st.dateMonth : new Date().getMonth()] || HINDI_MONTHS[0];
+                const y = st.dateYear || new Date().getFullYear();
+                return `${d} ${m} ${y}`;
+            }
+
+            function getFormattedRoute(st = appState) {
+                return (st.stops || []).map(s => String(s || '').trim()).filter(Boolean).join(' ➔ ');
+            }
+
+            function getOptimalCols(count) {
+                if (count <= 1) return 1;
+                if (count === 2) return 2;
+                if (count <= 6) return 3;
+                return 3;
+            }
+
+            function renderPreview() {
+                const titleVal = (appState.tripTitle || '').trim() || DEFAULT_TRIP_TITLE;
+                const pt = byId('previewTitle');
+                if (pt) pt.textContent = titleVal;
+
+                const mVal = (appState.topMantras || '').trim();
+                const pm = byId('previewMantras');
+                if (pm) {
+                    pm.textContent = mVal;
+                    pm.classList.toggle('hidden', !mVal);
+                }
+
+                const metaBox = byId('previewMetaBox');
+                if (metaBox) {
+                    const dayStr = (appState.day || '').trim() || '—';
+                    const dateStr = getFormattedDateHindi();
+                    const routeStr = getFormattedRoute() || '—';
+                    const kmStr = (appState.km || '').trim();
+
+                    let html = `<p><span class="font-bold text-[#7C2D12]">🚩 यात्रा दिवस:</span> <span class="font-semibold">${escapeHtml(dayStr)}</span>`;
+                    if (dateStr) html += ` <span class="text-amber-800 text-sm sm:text-base">(${escapeHtml(dateStr)})</span>`;
+                    html += `</p>`;
+                    html += `<p><span class="font-bold text-[#7C2D12]">🛣️ यात्रा मार्ग:</span> <span class="font-semibold">${escapeHtml(routeStr)}</span></p>`;
+                    if (kmStr) html += `<p><span class="font-bold text-[#7C2D12]">📏 कुल दूरी:</span> <span class="font-semibold">${escapeHtml(kmStr)} किलोमीटर</span></p>`;
+                    metaBox.innerHTML = html;
+                }
+
+                const capVal = (appState.darshanCaption !== undefined ? appState.darshanCaption : DEFAULT_DARSHAN_CAPTION).trim();
+                const capBox = byId('previewDarshanCaptionBox');
+                const capEl = byId('previewDarshanCaption');
+                if (capEl) capEl.textContent = capVal;
+                if (capBox) capBox.classList.toggle('hidden', !capVal);
+
+                const pList = byId('previewPlacesList');
+                if (pList) {
+                    pList.innerHTML = '';
+                    const valid = appState.places.filter(p => (p.name || '').trim() || (p.details || '').trim());
+                    if (valid.length === 0) {
+                        pList.innerHTML = '<p class="text-center text-amber-800/70 italic py-3">अभी कोई दर्शन स्थल नहीं जोड़ा गया है।</p>';
+                    } else {
+                        valid.forEach((p, idx) => {
+                            const item = document.createElement('div');
+                            item.className = 'bg-white rounded-2xl p-4 border border-amber-200 space-y-2 overflow-hidden';
+                            const h3 = document.createElement('h3');
+                            h3.className = 'font-serif text-lg sm:text-xl font-bold text-[#C2410C] safe-wrap';
+                            h3.textContent = `${idx + 1}. ${(p.name || 'दर्शन स्थल').trim()}`;
+                            item.appendChild(h3);
+                            if ((p.details || '').trim()) {
+                                const ptEl = document.createElement('p');
+                                ptEl.className = 'text-base leading-relaxed text-[#291810] whitespace-pre-line safe-wrap';
+                                ptEl.textContent = p.details.trim();
+                                item.appendChild(ptEl);
+                            }
+                            pList.appendChild(item);
+                        });
+                    }
+                }
+
+                // छायाचित्र दीर्घा
+                const gSec = byId('previewGallerySection');
+                const gGrid = byId('previewGalleryGrid');
+                if (gSec && gGrid) {
+                    gGrid.innerHTML = '';
+                    const photos = appState.galleryPhotos || [];
+                    if (photos.length === 0) {
+                        gSec.classList.add('hidden');
+                    } else {
+                        gSec.classList.remove('hidden');
+                        const cols = getOptimalCols(photos.length);
+                        gGrid.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
+                        photos.forEach((ph, idx) => {
+                            const wrap = document.createElement('div');
+                            wrap.className = 'bg-white rounded-2xl p-2 border border-amber-200 flex flex-col items-center gap-1.5';
+                            const fr = document.createElement('div');
+                            fr.className = 'w-full max-w-[180px] passport-frame rounded-xl border-2 border-amber-400';
+                            const im = document.createElement('img');
+                            im.src = ph.dataUrl;
+                            im.alt = `छायाचित्र ${idx + 1}`;
+                            im.className = 'w-full h-full';
+                            applyPassportImgStyle(im, ph.fitMode, ph.posY, ph.zoom);
+                            fr.appendChild(im);
+                            wrap.appendChild(fr);
+                            if ((ph.caption || '').trim()) {
+                                const cp = document.createElement('p');
+                                cp.className = 'text-xs sm:text-sm font-semibold text-[#7C2D12] text-center leading-snug whitespace-pre-line safe-wrap px-1';
+                                cp.textContent = ph.caption.trim();
+                                wrap.appendChild(cp);
+                            }
+                            gGrid.appendChild(wrap);
+                        });
+                    }
+                }
+
+                // निचला खंड
+                const bSec = byId('previewBottomSection');
+                const bWrap = byId('previewBottomPhotoWrap');
+                const bImg = byId('previewBottomPhotoImg');
+                const bTxt = byId('previewBottomRightText');
+                const txtVal = (bottomProfile.text || '').trim();
+                if (bSec) {
+                    if (!bottomProfile.dataUrl && !txtVal) {
+                        bSec.classList.add('hidden');
+                    } else {
+                        bSec.classList.remove('hidden');
+                        if (bottomProfile.dataUrl && bWrap && bImg) {
+                            bImg.src = bottomProfile.dataUrl;
+                            applyPassportImgStyle(bImg, bottomProfile.fitMode, bottomProfile.posY, 100);
+                            bWrap.classList.remove('hidden');
+                            if (bTxt) bTxt.style.textAlign = 'left';
+                        } else if (bWrap) {
+                            bWrap.classList.add('hidden');
+                            if (bTxt) bTxt.style.textAlign = 'center';
+                        }
+                        if (bTxt) bTxt.textContent = txtVal;
+                    }
+                }
+            }
+
+            function buildArticleText(forWhatsApp, st = appState, prof = bottomProfile) {
+                const b = (t) => forWhatsApp ? `*${t}*` : t;
+                const lines = [];
+                lines.push(b((st.tripTitle || '').trim() || DEFAULT_TRIP_TITLE));
+                const mv = (st.topMantras !== undefined ? st.topMantras : DEFAULT_TOP_MANTRAS).trim();
+                if (mv) { lines.push(''); lines.push(mv); }
+                lines.push('');
+
+                const dayVal = (st.day || '').trim();
+                const dateStr = getFormattedDateHindi(st);
+                if (dayVal || dateStr) {
+                    lines.push(`🚩 ${b('यात्रा दिवस:')} ${dayVal || '—'}${dateStr ? ' (' + dateStr + ')' : ''}`);
+                }
+                const rStr = getFormattedRoute(st);
+                if (rStr) lines.push(`🛣️ ${b('यात्रा मार्ग:')} ${rStr}`);
+                const kmVal = (st.km || '').trim();
+                if (kmVal) lines.push(`📏 ${b('कुल दूरी:')} ${kmVal} किलोमीटर`);
+
+                const cap = (st.darshanCaption !== undefined ? st.darshanCaption : DEFAULT_DARSHAN_CAPTION).trim();
+                if (cap) {
+                    lines.push('');
+                    lines.push(cap.split('\n').map(l => l.trim() ? b(l.trim()) : '').join('\n'));
+                }
+                lines.push('');
+
+                (st.places || []).filter(p => (p.name || '').trim() || (p.details || '').trim()).forEach((p, i) => {
+                    lines.push(b(`${i + 1}. ${(p.name || 'दर्शन स्थल').trim()}`));
+                    if ((p.details || '').trim()) lines.push(p.details.trim());
+                    lines.push('');
+                });
+
+                const bt = ((prof && prof.text) || '').trim();
+                if (bt) lines.push(bt);
+
+                return lines.join('\n').trim();
+            }
+
+            function copyToClipboard(text, msg) {
+                try {
+                    const ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.setAttribute('readonly', '');
+                    ta.style.position = 'fixed';
+                    ta.style.top = '-9999px';
+                    document.body.appendChild(ta);
+                    ta.focus();
+                    ta.select();
+                    const ok = document.execCommand('copy');
+                    document.body.removeChild(ta);
+                    if (ok) { showToast(msg); return; }
+                } catch (e) {}
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text)
+                        .then(() => showToast(msg))
+                        .catch(() => showToast('प्रतिलिपि बनाने में समस्या आई।'));
+                } else {
+                    showToast('प्रतिलिपि बनाने में समस्या आई।');
+                }
+            }
+
+            function copyForWhatsApp() {
+                copyToClipboard(buildArticleText(true), 'व्हाट्सएप हेतु लेख की प्रतिलिपि बन गई है!');
+            }
+
+            function copyForFacebook() {
+                copyToClipboard(buildArticleText(false), 'फेसबुक हेतु लेख की प्रतिलिपि बन गई है!');
+            }
+
+            function shareDirectWhatsApp() {
+                window.open('https://wa.me/?text=' + encodeURIComponent(buildArticleText(true)), '_blank');
+            }
+
+            /* =========================================================================
+               उच्च गुणवत्ता पी.एन.जी. निर्माण (1080x1920 मोबाइल स्क्रीन फिट + संयुक्त पी.एन.जी.)
+            ========================================================================= */
+            const PAGE_W = 1080;
+            const PAGE_H = 1920;
+
+            function loadImageAsync(src) {
+                return new Promise((resolve) => {
+                    if (!src) { resolve(null); return; }
+                    const im = new Image();
+                    im.onload = () => resolve(im);
+                    im.onerror = () => resolve(null);
+                    im.src = src;
+                });
+            }
+
+            function wrapCanvasText(ctx, text, maxWidth) {
+                const safeW = Math.max(40, maxWidth);
+                const paras = String(text || '').split('\n');
+                const out = [];
+                paras.forEach((para) => {
+                    if (!para.trim()) { out.push(''); return; }
+                    const words = para.split(/\s+/);
+                    let line = '';
+                    const splitLongToken = (tok) => {
+                        let chunk = '';
+                        for (const ch of Array.from(tok)) {
+                            const test = chunk + ch;
+                            if (ctx.measureText(test).width <= safeW || !chunk) {
+                                chunk = test;
+                            } else {
+                                out.push(chunk);
+                                chunk = ch;
+                            }
+                        }
+                        return chunk;
+                    };
+                    for (let i = 0; i < words.length; i++) {
+                        const w = words[i];
+                        if (!line) {
+                            line = ctx.measureText(w).width <= safeW ? w : splitLongToken(w);
+                        } else {
+                            const test = line + ' ' + w;
+                            if (ctx.measureText(test).width <= safeW) {
+                                line = test;
+                            } else {
+                                out.push(line);
+                                line = ctx.measureText(w).width <= safeW ? w : splitLongToken(w);
+                            }
+                        }
+                    }
+                    if (line) out.push(line);
+                });
+                return out;
+            }
+
+            function drawPassportPhoto(ctx, img, x, y, w, h, fitMode, posY, zoom) {
+                ctx.save();
+                ctx.imageSmoothingEnabled = true;
+                ctx.imageSmoothingQuality = 'high';
+                ctx.fillStyle = '#FFFFFF';
+                ctx.fillRect(x, y, w, h);
+                ctx.beginPath();
+                ctx.rect(x, y, w, h);
+                ctx.clip();
+
+                const iw = img.naturalWidth || img.width;
+                const ih = img.naturalHeight || img.height;
+                const z = (Number(zoom) || 100) / 100;
+                const yf = (typeof posY === 'number' ? posY : 0) / 100;
+                const baseScale = fitMode === 'contain' ? Math.min(w / iw, h / ih) : Math.max(w / iw, h / ih);
+                const scale = baseScale * z;
+                const dw = iw * scale;
+                const dh = ih * scale;
+                const dx = x + (w - dw) * 0.5;
+                const dy = y + (h - dh) * yf;
+
+                ctx.drawImage(img, dx, dy, dw, dh);
+                ctx.restore();
+            }
+
+            function createBlankPage() {
+                const c = document.createElement('canvas');
+                c.width = PAGE_W;
+                c.height = PAGE_H;
+                const ctx = c.getContext('2d');
+                ctx.imageSmoothingEnabled = true;
+                ctx.imageSmoothingQuality = 'high';
+
+                ctx.fillStyle = '#FFFBF2';
+                ctx.fillRect(0, 0, PAGE_W, PAGE_H);
+
+                ctx.strokeStyle = '#D97706';
+                ctx.lineWidth = 10;
+                ctx.strokeRect(18, 18, PAGE_W - 36, PAGE_H - 36);
+
+                ctx.strokeStyle = '#F59E0B';
+                ctx.lineWidth = 3;
+                ctx.strokeRect(32, 32, PAGE_W - 64, PAGE_H - 64);
+                return { canvas: c, ctx: ctx };
+            }
+
+            function drawBannerHeader(ctx, titleText, mantrasList, isFirst, dayStr) {
+                const boxX = 34;
+                const boxY = 34;
+                const boxW = PAGE_W - 68;
+                const safeTextW = boxW - 64;
+
+                if (isFirst) {
+                    let tSize = 46;
+                    ctx.font = `700 ${tSize}px "Tiro Devanagari Hindi", serif`;
+                    let tLines = wrapCanvasText(ctx, titleText, safeTextW);
+                    if (tLines.length > 2) {
+                        tSize = 40;
+                        ctx.font = `700 ${tSize}px "Tiro Devanagari Hindi", serif`;
+                        tLines = wrapCanvasText(ctx, titleText, safeTextW);
+                    }
+                    if (tLines.length > 3) {
+                        tSize = 34;
+                        ctx.font = `700 ${tSize}px "Tiro Devanagari Hindi", serif`;
+                        tLines = wrapCanvasText(ctx, titleText, safeTextW);
+                    }
+                    const tLineH = Math.round(tSize * 1.32);
+
+                    const mSize = 26;
+                    const mLineH = 36;
+                    ctx.font = `600 ${mSize}px "Noto Sans Devanagari", sans-serif`;
+                    const mLines = [];
+                    mantrasList.forEach(m => {
+                        wrapCanvasText(ctx, m, safeTextW).forEach(l => mLines.push(l));
+                    });
+
+                    const topPad = 28;
+                    const midPad = mLines.length > 0 ? 16 : 0;
+                    const botPad = 26;
+                    const headerH = topPad + (tLines.length * tLineH) + midPad + (mLines.length * mLineH) + botPad;
+
+                    const grad = ctx.createLinearGradient(0, boxY, 0, boxY + headerH);
+                    grad.addColorStop(0, '#7C2D12');
+                    grad.addColorStop(1, '#C2410C');
+                    ctx.fillStyle = grad;
+                    ctx.fillRect(boxX, boxY, boxW, headerH);
+
+                    ctx.save();
+                    ctx.beginPath();
+                    ctx.rect(boxX, boxY, boxW, headerH);
+                    ctx.clip();
+
+                    ctx.textAlign = 'center';
+                    ctx.fillStyle = '#FEF3C7';
+                    ctx.font = `700 ${tSize}px "Tiro Devanagari Hindi", serif`;
+                    let y = boxY + topPad + tSize;
+                    tLines.forEach(l => {
+                        ctx.fillText(l, PAGE_W / 2, y);
+                        y += tLineH;
+                    });
+
+                    if (mLines.length > 0) {
+                        y = y - tLineH + midPad + mLineH;
+                        ctx.fillStyle = '#FFFBEB';
+                        ctx.font = `600 ${mSize}px "Noto Sans Devanagari", sans-serif`;
+                        mLines.forEach(l => {
+                            ctx.fillText(l, PAGE_W / 2, y);
+                            y += mLineH;
+                        });
+                    }
+                    ctx.restore();
+                    return boxY + headerH + 22;
+                } else {
+                    const sub = `${titleText}  •  यात्रा दिवस ${dayStr}`;
+                    let sSize = 34;
+                    ctx.font = `700 ${sSize}px "Tiro Devanagari Hindi", serif`;
+                    let sLines = wrapCanvasText(ctx, sub, safeTextW);
+                    if (sLines.length > 2) {
+                        sSize = 28;
+                        ctx.font = `700 ${sSize}px "Tiro Devanagari Hindi", serif`;
+                        sLines = wrapCanvasText(ctx, sub, safeTextW);
+                    }
+                    const sLineH = Math.round(sSize * 1.3);
+                    const headerH = 22 + (sLines.length * sLineH) + 20;
+
+                    const grad = ctx.createLinearGradient(0, boxY, 0, boxY + headerH);
+                    grad.addColorStop(0, '#7C2D12');
+                    grad.addColorStop(1, '#C2410C');
+                    ctx.fillStyle = grad;
+                    ctx.fillRect(boxX, boxY, boxW, headerH);
+
+                    ctx.save();
+                    ctx.beginPath();
+                    ctx.rect(boxX, boxY, boxW, headerH);
+                    ctx.clip();
+                    ctx.textAlign = 'center';
+                    ctx.fillStyle = '#FEF3C7';
+                    ctx.font = `700 ${sSize}px "Tiro Devanagari Hindi", serif`;
+                    let y = boxY + 22 + sSize;
+                    sLines.forEach(l => {
+                        ctx.fillText(l, PAGE_W / 2, y);
+                        y += sLineH;
+                    });
+                    ctx.restore();
+                    return boxY + headerH + 22;
+                }
+            }
+
+            async function generateAndDownloadPng(mode) {
+                const btn1 = byId('btnDownloadMobilePng');
+                const btn2 = byId('btnDownloadJointPng');
+                const activeBtn = mode === 'joint' ? btn2 : btn1;
+                const origHtml = activeBtn ? activeBtn.innerHTML : '';
+
+                if (btn1) btn1.disabled = true;
+                if (btn2) btn2.disabled = true;
+                if (activeBtn) activeBtn.innerHTML = '<span class="spinner"></span><span>उच्च गुणवत्ता पी.एन.जी. तैयार हो रही है...</span>';
+
+                try {
+                    if (document.fonts && document.fonts.ready) {
+                        await document.fonts.ready;
+                    }
+
+                    const titleText = (appState.tripTitle || '').trim() || DEFAULT_TRIP_TITLE;
+                    const mantrasList = (appState.topMantras || '').split('\n').map(s => s.trim()).filter(Boolean);
+                    const dayStr = (appState.day || '').trim() || '1';
+                    const dateStr = getFormattedDateHindi();
+                    const routeStr = getFormattedRoute() || '—';
+                    const kmStr = (appState.km || '').trim();
+                    const captionText = (appState.darshanCaption !== undefined ? appState.darshanCaption : DEFAULT_DARSHAN_CAPTION).trim();
+                    const validPlaces = appState.places.filter(p => (p.name || '').trim() || (p.details || '').trim());
+
+                    const loadedGallery = [];
+                    for (const ph of (appState.galleryPhotos || [])) {
+                        const im = await loadImageAsync(ph.dataUrl);
+                        if (im) loadedGallery.push({ img: im, meta: ph });
+                    }
+                    const bottomImg = await loadImageAsync(bottomProfile.dataUrl);
+                    const bottomText = (bottomProfile.text || '').trim();
+
+                    const pad = 54;
+                    const contentW = PAGE_W - pad * 2;
+                    const maxY = PAGE_H - 92;
+
+                    const pages = [];
+                    let cur = createBlankPage();
+                    pages.push(cur);
+                    let y = drawBannerHeader(cur.ctx, titleText, mantrasList, true, dayStr);
+
+                    function nextPage() {
+                        cur = createBlankPage();
+                        pages.push(cur);
+                        y = drawBannerHeader(cur.ctx, titleText, mantrasList, false, dayStr);
+                    }
+
+                    // 1. मेटा बॉक्स
+                    cur.ctx.font = '700 26px "Noto Sans Devanagari", sans-serif';
+                    const metaLines = [
+                        ...wrapCanvasText(cur.ctx, `🚩 यात्रा दिवस: ${dayStr}${dateStr ? ' (' + dateStr + ')' : ''}`, contentW - 40),
+                        ...wrapCanvasText(cur.ctx, `🛣️ यात्रा मार्ग: ${routeStr}`, contentW - 40)
+                    ];
+                    if (kmStr) metaLines.push(...wrapCanvasText(cur.ctx, `📏 कुल दूरी: ${kmStr} किलोमीटर`, contentW - 40));
+
+                    const metaH = metaLines.length * 36 + 24;
+                    cur.ctx.fillStyle = '#FFFFFF';
+                    cur.ctx.strokeStyle = '#FCD34D';
+                    cur.ctx.lineWidth = 3;
+                    cur.ctx.fillRect(pad, y, contentW, metaH);
+                    cur.ctx.strokeRect(pad, y, contentW, metaH);
+
+                    cur.ctx.textAlign = 'left';
+                    cur.ctx.fillStyle = '#7C2D12';
+                    let my = y + 36;
+                    metaLines.forEach(l => { cur.ctx.fillText(l, pad + 20, my); my += 36; });
+                    y += metaH + 22;
+
+                    // 2. दर्शन लाभ कैप्शन
+                    if (captionText) {
+                        cur.ctx.font = '700 32px "Tiro Devanagari Hindi", serif';
+                        const cLines = wrapCanvasText(cur.ctx, captionText, contentW);
+                        const cH = cLines.length * 42;
+                        if (y + cH > maxY) nextPage();
+                        cur.ctx.textAlign = 'center';
+                        cur.ctx.fillStyle = '#7C2D12';
+                        cur.ctx.font = '700 32px "Tiro Devanagari Hindi", serif';
+                        cLines.forEach(l => { cur.ctx.fillText(l, PAGE_W / 2, y + 30); y += 42; });
+                        y += 10;
+                    }
+
+                    // 3. दर्शन स्थल
+                    for (let i = 0; i < validPlaces.length; i++) {
+                        const p = validPlaces[i];
+                        cur.ctx.font = '700 30px "Tiro Devanagari Hindi", serif';
+                        const tLines = wrapCanvasText(cur.ctx, `${i + 1}. ${(p.name || 'दर्शन स्थल').trim()}`, contentW - 40);
+                        cur.ctx.font = '400 25px "Noto Sans Devanagari", sans-serif';
+                        let rem = (p.details || '').trim() ? wrapCanvasText(cur.ctx, p.details.trim(), contentW - 40) : [];
+
+                        let firstChunk = true;
+                        while (firstChunk || rem.length > 0) {
+                            const chunkTitle = firstChunk ? tLines : wrapCanvasText(cur.ctx, `${i + 1}. ${(p.name || 'दर्शन स्थल').trim()} (जारी...)`, contentW - 40);
+                            const headH = 22 + chunkTitle.length * 38;
+                            const minNeed = headH + (rem.length > 0 ? 70 : 12);
+                            if (y + minNeed > maxY) nextPage();
+
+                            const avail = maxY - y - headH - 14;
+                            const fitCount = rem.length > 0 ? Math.max(1, Math.floor(avail / 34)) : 0;
+                            const take = rem.slice(0, fitCount);
+                            rem = rem.slice(fitCount);
+
+                            const boxH = headH + take.length * 34 + 14;
+                            cur.ctx.fillStyle = '#FFFFFF';
+                            cur.ctx.strokeStyle = '#FDE68A';
+                            cur.ctx.lineWidth = 2;
+                            cur.ctx.fillRect(pad, y, contentW, boxH);
+                            cur.ctx.strokeRect(pad, y, contentW, boxH);
+
+                            let py = y + 36;
+                            cur.ctx.textAlign = 'left';
+                            cur.ctx.fillStyle = '#C2410C';
+                            cur.ctx.font = '700 30px "Tiro Devanagari Hindi", serif';
+                            chunkTitle.forEach(l => { cur.ctx.fillText(l, pad + 20, py); py += 38; });
+
+                            cur.ctx.fillStyle = '#1C100B';
+                            cur.ctx.font = '400 25px "Noto Sans Devanagari", sans-serif';
+                            take.forEach(l => { cur.ctx.fillText(l, pad + 20, py); py += 34; });
+
+                            y += boxH + 16;
+                            firstChunk = false;
+                        }
+                    }
+
+                    // 4. पासपोर्ट छायाचित्र दीर्घा (पंक्तिवार — कभी आधी फोटो नहीं कटेगी)
+                    if (loadedGallery.length > 0) {
+                        const cols = getOptimalCols(loadedGallery.length);
+                        const gap = 18;
+                        const cellW = Math.floor((contentW - gap * (cols - 1)) / cols);
+                        const frameW = Math.min(cellW - 16, cols === 1 ? 300 : (cols === 2 ? 260 : 210));
+                        const frameH = Math.round(frameW * (9 / 7));
+
+                        for (let r = 0; r < loadedGallery.length; r += cols) {
+                            const rowItems = loadedGallery.slice(r, r + cols);
+                            cur.ctx.font = '600 20px "Noto Sans Devanagari", sans-serif';
+                            let maxCapLines = 0;
+                            const prep = rowItems.map(item => {
+                                const cl = (item.meta.caption || '').trim() ? wrapCanvasText(cur.ctx, item.meta.caption.trim(), cellW - 14) : [];
+                                if (cl.length > maxCapLines) maxCapLines = cl.length;
+                                return { item: item, cl: cl };
+                            });
+
+                            const rowH = frameH + 22 + (maxCapLines > 0 ? (maxCapLines * 27 + 10) : 0);
+                            if (y + rowH > maxY) nextPage();
+
+                            const totalW = rowItems.length * cellW + (rowItems.length - 1) * gap;
+                            let sx = (PAGE_W - totalW) / 2;
+
+                            prep.forEach(({ item, cl }) => {
+                                cur.ctx.fillStyle = '#FFFFFF';
+                                cur.ctx.strokeStyle = '#FCD34D';
+                                cur.ctx.lineWidth = 2;
+                                cur.ctx.fillRect(sx, y, cellW, rowH);
+                                cur.ctx.strokeRect(sx, y, cellW, rowH);
+
+                                const fx = sx + (cellW - frameW) / 2;
+                                const fy = y + 10;
+                                drawPassportPhoto(cur.ctx, item.img, fx, fy, frameW, frameH, item.meta.fitMode, item.meta.posY, item.meta.zoom);
+
+                                cur.ctx.strokeStyle = '#D97706';
+                                cur.ctx.lineWidth = 3;
+                                cur.ctx.strokeRect(fx, fy, frameW, frameH);
+
+                                if (cl.length > 0) {
+                                    cur.ctx.textAlign = 'center';
+                                    cur.ctx.fillStyle = '#7C2D12';
+                                    cur.ctx.font = '600 20px "Noto Sans Devanagari", sans-serif';
+                                    let cy = fy + frameH + 26;
+                                    cl.forEach(line => { cur.ctx.fillText(line, sx + cellW / 2, cy); cy += 27; });
+                                }
+                                sx += cellW + gap;
+                            });
+                            y += rowH + 18;
+                        }
+                    }
+
+                    // 5. निचला बायाँ पासपोर्ट फोटो एवं दाहिना विवरण बक्सा
+                    if (bottomImg || bottomText) {
+                        const pw = bottomImg ? 168 : 0;
+                        const ph = bottomImg ? 216 : 0;
+                        const tw = bottomImg ? (contentW - pw - 64) : (contentW - 44);
+                        cur.ctx.font = '600 26px "Noto Sans Devanagari", sans-serif';
+                        const nLines = bottomText ? wrapCanvasText(cur.ctx, bottomText, tw) : [];
+                        const textH = nLines.length * 36;
+                        const boxH = Math.max(ph, textH) + 38;
+                        if (y + boxH > maxY) nextPage();
+
+                        cur.ctx.fillStyle = '#FFFFFF';
+                        cur.ctx.strokeStyle = '#F59E0B';
+                        cur.ctx.lineWidth = 3;
+                        cur.ctx.fillRect(pad, y, contentW, boxH);
+                        cur.ctx.strokeRect(pad, y, contentW, boxH);
+
+                        if (bottomImg) {
+                            const px = pad + 20;
+                            const py = y + (boxH - ph) / 2;
+                            drawPassportPhoto(cur.ctx, bottomImg, px, py, pw, ph, bottomProfile.fitMode, bottomProfile.posY, 100);
+                            cur.ctx.strokeStyle = '#C2410C';
+                            cur.ctx.lineWidth = 3;
+                            cur.ctx.strokeRect(px, py, pw, ph);
+
+                            if (nLines.length > 0) {
+                                cur.ctx.textAlign = 'left';
+                                cur.ctx.fillStyle = '#1C100B';
+                                cur.ctx.font = '600 26px "Noto Sans Devanagari", sans-serif';
+                                const tx = px + pw + 24;
+                                let ty = y + (boxH - textH) / 2 + 26;
+                                nLines.forEach(l => { cur.ctx.fillText(l, tx, ty); ty += 36; });
+                            }
+                        } else if (nLines.length > 0) {
+                            cur.ctx.textAlign = 'center';
+                            cur.ctx.fillStyle = '#1C100B';
+                            cur.ctx.font = '600 26px "Noto Sans Devanagari", sans-serif';
+                            let ty = y + (boxH - textH) / 2 + 26;
+                            nLines.forEach(l => { cur.ctx.fillText(l, PAGE_W / 2, ty); ty += 36; });
+                        }
+                    }
+
+                    // पृष्ठ संख्या
+                    if (pages.length > 1) {
+                        pages.forEach((pg, idx) => {
+                            pg.ctx.textAlign = 'center';
+                            pg.ctx.fillStyle = '#9A3412';
+                            pg.ctx.font = '700 22px "Noto Sans Devanagari", sans-serif';
+                            pg.ctx.fillText(`पृष्ठ ${idx + 1} / ${pages.length}`, PAGE_W / 2, PAGE_H - 48);
+                        });
+                    }
+
+                    // अंतिम कैनवास निर्माण
+                    let finalCanvas;
+                    const layoutEl = document.querySelector('input[name="jointLayoutMode"]:checked');
+                    const jointMode = layoutEl ? layoutEl.value : 'sideBySide';
+
+                    if (pages.length === 1) {
+                        finalCanvas = pages[0].canvas;
+                    } else {
+                        finalCanvas = buildJointCanvas(pages, jointMode);
+                    }
+
+                    const safeDay = dayStr.replace(/\s+/g, '_');
+                    const fileName = pages.length > 1
+                        ? `तीर्थ_यात्रा_दिवस_${safeDay}_संयुक्त_${pages.length}_पृष्ठ.png`
+                        : `तीर्थ_यात्रा_दिवस_${safeDay}.png`;
+
+                    await exportCanvasToGalleryAndPreview(finalCanvas, fileName, pages.length);
+                } catch (err) {
+                    showToast('पी.एन.जी. बनाने में समस्या आई। कृपया पुनः प्रयास करें।');
+                } finally {
+                    if (btn1) btn1.disabled = false;
+                    if (btn2) btn2.disabled = false;
+                    if (activeBtn) activeBtn.innerHTML = origHtml;
+                }
+            }
+
+            function buildJointCanvas(pages, mode) {
+                const gap = 24;
+                const outer = 20;
+                const cols = mode === 'vertical' ? 1 : 2;
+                const rows = mode === 'vertical' ? pages.length : Math.ceil(pages.length / 2);
+                const rawW = cols * PAGE_W + (cols - 1) * gap + outer * 2;
+                const rawH = rows * PAGE_H + (rows - 1) * gap + outer * 2;
+
+                // मोबाइल क्रोम सुरक्षित पिक्सेल सीमा (14,000,000 पिक्सेल)
+                const MAX_PIXELS = 14000000;
+                const area = rawW * rawH;
+                const scale = area > MAX_PIXELS ? Math.sqrt(MAX_PIXELS / area) : 1;
+
+                const outW = Math.round(rawW * scale);
+                const outH = Math.round(rawH * scale);
+
+                const joint = document.createElement('canvas');
+                joint.width = outW;
+                joint.height = outH;
+                const jctx = joint.getContext('2d');
+                jctx.imageSmoothingEnabled = true;
+                jctx.imageSmoothingQuality = 'high';
+
+                jctx.fillStyle = '#FEF3C7';
+                jctx.fillRect(0, 0, outW, outH);
+
+                const sOut = outer * scale;
+                const sGap = gap * scale;
+                const sW = PAGE_W * scale;
+                const sH = PAGE_H * scale;
+
+                pages.forEach((pg, idx) => {
+                    const c = mode === 'vertical' ? 0 : (idx % 2);
+                    const r = mode === 'vertical' ? idx : Math.floor(idx / 2);
+                    jctx.drawImage(pg.canvas, sOut + c * (sW + sGap), sOut + r * (sH + sGap), sW, sH);
+                });
+                return joint;
+            }
+
+            function exportCanvasToGalleryAndPreview(canvas, fileName, pageCount) {
+                return new Promise((resolve) => {
+                    const showPreviewBox = (url) => {
+                        const box = byId('pngResultBox');
+                        const img = byId('pngResultImg');
+                        const lnk = byId('pngResultDownloadLink');
+                        const meta = byId('pngResultMeta');
+                        if (img) img.src = url;
+                        if (lnk) { lnk.href = url; lnk.download = fileName; }
+                        if (meta) {
+                            meta.textContent = pageCount > 1
+                                ? `कुल ${pageCount} पृष्ठों को एक साथ जोड़कर उच्च गुणवत्ता पी.एन.जी. तैयार की गई है।`
+                                : 'मोबाइल स्क्रीन (9:16) के अनुकूल उच्च गुणवत्ता पी.एन.जी. तैयार है।';
+                        }
+                        if (box) box.classList.remove('hidden');
+                    };
+
+                    const triggerAnchor = (url) => {
+                        const a = document.createElement('a');
+                        a.href = url;
+                        a.download = fileName;
+                        a.style.display = 'none';
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                    };
+
+                    try {
+                        if (canvas.toBlob) {
+                            canvas.toBlob((blob) => {
+                                if (blob) {
+                                    if (lastGeneratedPngUrl) URL.revokeObjectURL(lastGeneratedPngUrl);
+                                    lastGeneratedPngUrl = URL.createObjectURL(blob);
+                                    showPreviewBox(lastGeneratedPngUrl);
+                                    triggerAnchor(lastGeneratedPngUrl);
+                                    showToast(pageCount > 1
+                                        ? `सभी ${pageCount} पृष्ठों की संयुक्त पी.एन.जी. गैलरी में डाउनलोड हो गई है!`
+                                        : 'पी.एन.जी. फाइल सीधे गैलरी में डाउनलोड हो गई है!');
+                                    resolve(true);
+                                } else {
+                                    const dataUrl = canvas.toDataURL('image/png');
+                                    showPreviewBox(dataUrl);
+                                    triggerAnchor(dataUrl);
+                                    showToast('पी.एन.जी. फाइल गैलरी में डाउनलोड हो गई है!');
+                                    resolve(true);
+                                }
+                            }, 'image/png');
+                        } else {
+                            const dataUrl = canvas.toDataURL('image/png');
+                            showPreviewBox(dataUrl);
+                            triggerAnchor(dataUrl);
+                            showToast('पी.एन.जी. फाइल गैलरी में डाउनलोड हो गई है!');
+                            resolve(true);
+                        }
+                    } catch (e) {
+                        resolve(false);
+                    }
+                });
+            }
+
+            function closePngResultBox() {
+                const box = byId('pngResultBox');
+                if (box) box.classList.add('hidden');
+            }
+
+            /* =========================================================================
+               सहेजे गए दिन एवं नया दिन प्रारंभ करना
+            ========================================================================= */
+            async function saveCurrentDayToArchive() {
+                try {
+                    const entryId = appState.editingArchiveId || Date.now();
+                    appState.editingArchiveId = entryId;
+                    const entry = {
+                        id: entryId,
+                        savedAt: new Date().toLocaleDateString('hi-IN'),
+                        data: JSON.parse(JSON.stringify(appState)),
+                        bottomProfile: JSON.parse(JSON.stringify(bottomProfile))
+                    };
+
+                    const idx = savedArchive.findIndex(a => a.id === entryId);
+                    if (idx >= 0) savedArchive[idx] = entry;
+                    else savedArchive.unshift(entry);
+                    savedArchive.sort((a, b) => (Number(b.id) || 0) - (Number(a.id) || 0));
+
+                    await persistAllNow();
+                    renderArchiveList();
+                    showToast(`यात्रा दिवस ${(appState.day || '').trim() || '—'} सफलतापूर्वक सहेज लिया गया है!`);
+                } catch (e) {
+                    showToast('सहेजने में समस्या आई। कृपया पुनः प्रयास करें।');
+                }
+            }
+
+            function renderArchiveList() {
+                const container = byId('archiveListContainer');
+                const badge = byId('archiveCountBadge');
+                if (badge) {
+                    badge.textContent = String(savedArchive.length);
+                    badge.classList.toggle('hidden', savedArchive.length === 0);
+                }
+                if (!container) return;
+                container.innerHTML = '';
+
+                if (savedArchive.length === 0) {
+                    container.innerHTML = `
+                        <div class="text-center py-10 text-amber-900/70 space-y-2">
+                            <div class="text-4xl">📖</div>
+                            <p class="font-semibold text-base">अभी तक कोई भी यात्रा दिवस सहेजा नहीं गया है।</p>
+                            <p class="text-sm">लिखें खंड में जाकर “आज की यात्रा सहेजें” बटन दबाएँ।</p>
+                        </div>`;
+                    return;
+                }
+
+                savedArchive.forEach((item) => {
+                    const d = item.data || {};
+                    const dayTitle = `यात्रा दिवस ${(d.day || '').trim() || '—'}`;
+                    const dateStr = getFormattedDateHindi(d);
+                    const routeStr = getFormattedRoute(d) || 'मार्ग दर्ज नहीं';
+                    const pCount = (d.places || []).filter(p => (p.name || '').trim()).length;
+                    const gCount = (d.galleryPhotos || []).length;
+
+                    const card = document.createElement('div');
+                    card.className = 'bg-[#FFFBF2] rounded-2xl p-4 border-2 border-amber-200 space-y-3';
+                    card.innerHTML = `
+                        <div>
+                            <h3 class="font-serif text-lg sm:text-xl font-bold text-[#7C2D12]">
+                                🚩 ${escapeHtml(dayTitle)} ${dateStr ? `<span class="text-sm font-normal text-amber-800">(${escapeHtml(dateStr)})</span>` : ''}
+                            </h3>
+                            <p class="text-sm text-[#291810] mt-1">🛣️ ${escapeHtml(routeStr)}</p>
+                            <p class="text-xs text-amber-800 mt-1">🛕 दर्शन स्थल: ${pCount} | 📸 छायाचित्र: ${gCount} ${d.km ? `| 📏 ${escapeHtml(d.km)} किलोमीटर` : ''}</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 pt-1">
+                            <button type="button" onclick="loadArchiveItem(${item.id})" class="touch-btn flex-1 py-2 px-3 rounded-xl bg-[#C2410C] hover:bg-[#9A3412] text-white font-bold text-sm transition">
+                                📂 खोलें
+                            </button>
+                            <button type="button" onclick="copyArchiveItem(${item.id})" class="touch-btn flex-1 py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition">
+                                📋 प्रतिलिपि बनाएँ
+                            </button>
+                            <button type="button" onclick="openDeleteArchiveModal(${item.id})" class="touch-btn py-2 px-3.5 rounded-xl bg-red-100 hover:bg-red-200 text-red-700 font-bold text-sm transition">
+                                🗑️ हटाएँ
+                            </button>
+                        </div>`;
+                    container.appendChild(card);
+                });
+            }
+
+            async function loadArchiveItem(id) {
+                const found = savedArchive.find(a => a.id === id);
+                if (!found) return;
+                appState = normalizeDraft(JSON.parse(JSON.stringify(found.data)));
+                appState.editingArchiveId = found.id;
+                if (found.bottomProfile) {
+                    bottomProfile = Object.assign({ dataUrl: '', fitMode: 'cover', posY: 0, text: '' }, JSON.parse(JSON.stringify(found.bottomProfile)));
+                }
+                await persistAllNow();
+                syncInputsFromState();
+                updateLiveHeader();
+                renderStops();
+                renderPlaces();
+                renderGalleryEditor();
+                renderBottomPhotoUI();
+                switchTab('write');
+                showToast('सहेजा गया यात्रा दिवस संपादन हेतु खुल गया है।');
+            }
+
+            function copyArchiveItem(id) {
+                const found = savedArchive.find(a => a.id === id);
+                if (!found) return;
+                copyToClipboard(buildArticleText(true, found.data, found.bottomProfile || bottomProfile), 'सहेजे गए दिन के लेख की प्रतिलिपि बन गई है!');
+            }
+
+            function openDeleteArchiveModal(id) {
+                pendingDeleteArchiveId = id;
+                const m = byId('deleteArchiveModal');
+                if (m) m.classList.remove('hidden');
+            }
+
+            function closeDeleteArchiveModal() {
+                pendingDeleteArchiveId = null;
+                const m = byId('deleteArchiveModal');
+                if (m) m.classList.add('hidden');
+            }
+
+            async function confirmDeleteArchiveItem() {
+                if (pendingDeleteArchiveId !== null) {
+                    savedArchive = savedArchive.filter(a => a.id !== pendingDeleteArchiveId);
+                    if (appState.editingArchiveId === pendingDeleteArchiveId) appState.editingArchiveId = null;
+                    await persistAllNow();
+                    renderArchiveList();
+                    showToast('सहेजा गया दिन हटा दिया गया है।');
+                }
+                closeDeleteArchiveModal();
+            }
+
+            function openNewDayModal() {
+                const m = byId('newDayModal');
+                if (m) m.classList.remove('hidden');
+            }
+
+            function closeNewDayModal() {
+                const m = byId('newDayModal');
+                if (m) m.classList.add('hidden');
+            }
+
+            async function confirmStartNewDay(saveFirst) {
+                if (saveFirst) await saveCurrentDayToArchive();
+                const numDay = parseInt((appState.day || '').trim(), 10);
+                const nextDay = !isNaN(numDay) ? String(numDay + 1) : '';
+                const keptTitle = appState.tripTitle !== undefined ? appState.tripTitle : DEFAULT_TRIP_TITLE;
+                const keptMantras = appState.topMantras !== undefined ? appState.topMantras : DEFAULT_TOP_MANTRAS;
+                const keptCaption = appState.darshanCaption !== undefined ? appState.darshanCaption : DEFAULT_DARSHAN_CAPTION;
+
+                appState = createEmptyDraft();
+                appState.day = nextDay;
+                appState.tripTitle = keptTitle;
+                appState.topMantras = keptMantras;
+                appState.darshanCaption = keptCaption;
+
+                await persistAllNow();
+                syncInputsFromState();
+                updateLiveHeader();
+                renderStops();
+                renderPlaces();
+                renderGalleryEditor();
+                closeNewDayModal();
+                switchTab('write');
+                showToast('नया यात्रा दिवस प्रारंभ हो गया है! शुभ यात्रा।');
+            }
+
+            /* =========================================================================
+               स्वयं-संपूर्ण HTML डाउनलोड एवं बैकअप आयात/निर्यात
+            ========================================================================= */
+            function buildBackupPayload() {
+                return {
+                    version: 4,
+                    exportedAt: new Date().toISOString(),
+                    draft: appState,
+                    bottomProfile: bottomProfile,
+                    archive: savedArchive
+                };
+            }
+
+            async function downloadSelfContainedHtml() {
+                try {
+                    await persistAllNow();
+                    const clone = document.documentElement.cloneNode(true);
+                    const head = clone.querySelector('head');
+                    if (head) {
+                        head.querySelectorAll('style').forEach(s => {
+                            if (s.id !== 'appBaseStyles') s.remove();
+                        });
+                    }
+
+                    const showW = clone.querySelector('#sectionWrite');
+                    const hideP = clone.querySelector('#sectionPreview');
+                    const hideA = clone.querySelector('#sectionArchive');
+                    if (showW) showW.classList.remove('hidden');
+                    if (hideP) hideP.classList.add('hidden');
+                    if (hideA) hideA.classList.add('hidden');
+
+                    ['toastBox', 'newDayModal', 'deleteArchiveModal', 'pngResultBox'].forEach(id => {
+                        const el = clone.querySelector('#' + id);
+                        if (el) el.classList.add('hidden');
+                    });
+
+                    ['stopsContainer', 'placesContainer', 'galleryEditorGrid', 'archiveListContainer', 'previewMetaBox', 'previewPlacesList', 'previewGalleryGrid', 'dateDaySelect', 'dateMonthSelect', 'dateYearSelect'].forEach(id => {
+                        const el = clone.querySelector('#' + id);
+                        if (el) el.innerHTML = '';
+                    });
+
+                    const safeJson = JSON.stringify(buildBackupPayload()).replace(new RegExp('<' + '/script', 'gi'), '<\\' + '/script');
+                    const embNode = clone.querySelector('#embeddedTeerthData');
+                    if (embNode) embNode.textContent = safeJson;
+
+                    const htmlStr = '<!DOCTYPE html>\n' + clone.outerHTML;
+                    const blob = new Blob([htmlStr], { type: 'text/html;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = '40_दिवसीय_तीर्थ_2026-27_सहेजे_दिनों_सहित.html';
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    setTimeout(() => URL.revokeObjectURL(url), 4000);
+                    showToast(`सभी ${savedArchive.length} सहेजे गए दिनों सहित संचिका डाउनलोड हो गई है!`);
+                } catch (e) {
+                    showToast('संचिका डाउनलोड करने में समस्या आई।');
+                }
+            }
+
+            function downloadBackupJson() {
+                try {
+                    const blob = new Blob([JSON.stringify(buildBackupPayload(), null, 2)], { type: 'application/json;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'तीर्थ_यात्रा_बैकअप.json';
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    setTimeout(() => URL.revokeObjectURL(url), 4000);
+                    showToast('बैकअप फाइल सहेज ली गई है!');
+                } catch (e) {
+                    showToast('बैकअप फाइल सहेजने में समस्या आई।');
+                }
+            }
+
+            function handleBackupFileImport(event) {
+                const inputEl = event && event.target;
+                const file = inputEl && inputEl.files ? inputEl.files[0] : null;
+                if (inputEl) inputEl.value = '';
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = async (ev) => {
+                    try {
+                        const txt = String(ev.target.result || '').trim();
+                        let parsed = null;
+                        if (txt.startsWith('{')) {
+                            parsed = JSON.parse(txt);
+                        } else {
+                            const doc = new DOMParser().parseFromString(txt, 'text/html');
+                            const n1 = doc.getElementById('embeddedTeerthData');
+                            const n2 = doc.getElementById('embeddedBackupData');
+                            if (n1 && n1.textContent && n1.textContent.trim() !== 'null') {
+                                parsed = JSON.parse(n1.textContent.trim());
+                            } else if (n2 && n2.textContent && n2.textContent.trim() !== 'null') {
+                                parsed = JSON.parse(n2.textContent.trim());
+                            } else {
+                                const m = txt.match(/window\.__EMBEDDED_TEERTH_DATA__\s*=\s*(\{[\s\S]*?\});/);
+                                if (m && m[1]) parsed = JSON.parse(m[1]);
+                            }
+                        }
+
+                        if (!parsed || typeof parsed !== 'object') {
+                            showToast('इस फाइल में कोई सहेजा गया यात्रा संग्रह नहीं मिला।');
+                            return;
+                        }
+
+                        const added = Array.isArray(parsed.archive) ? mergeArchiveList(parsed.archive) : 0;
+                        if (parsed.bottomProfile) normalizeBottomProfile(parsed.bottomProfile);
+                        else if (parsed.profile) normalizeBottomProfile(parsed.profile);
+
+                        await persistAllNow();
+                        syncInputsFromState();
+                        renderBottomPhotoUI();
+                        renderArchiveList();
+                        showToast(added > 0 ? `${added} नए यात्रा दिवस सफलतापूर्वक जोड़ दिए गए हैं!` : 'सभी सहेजे गए दिन पहले से यहाँ मौजूद हैं।');
+                    } catch (e) {
+                        showToast('फाइल पढ़ने में समस्या आई।');
+                    }
+                };
+                reader.readAsText(file, 'utf-8');
+            }
+
+            /* =========================================================================
+               सभी बटन हैंडलर को सुरक्षित रूप से window पर जोड़ना
+            ========================================================================= */
+            window.switchTab = switchTab;
+            window.resetTripTitle = resetTripTitle;
+            window.resetTopMantras = resetTopMantras;
+            window.resetDarshanCaption = resetDarshanCaption;
+            window.addStop = addStop;
+            window.addPlace = addPlace;
+            window.handleGalleryUpload = handleGalleryUpload;
+            window.clearAllGalleryPhotos = clearAllGalleryPhotos;
+            window.handleBottomPhotoUpload = handleBottomPhotoUpload;
+            window.updateBottomPhotoSetting = updateBottomPhotoSetting;
+            window.removeBottomPhoto = removeBottomPhoto;
+            window.generateAndDownloadPng = generateAndDownloadPng;
+            window.closePngResultBox = closePngResultBox;
+            window.copyForWhatsApp = copyForWhatsApp;
+            window.copyForFacebook = copyForFacebook;
+            window.shareDirectWhatsApp = shareDirectWhatsApp;
+            window.saveCurrentDayToArchive = saveCurrentDayToArchive;
+            window.loadArchiveItem = loadArchiveItem;
+            window.copyArchiveItem = copyArchiveItem;
+            window.openDeleteArchiveModal = openDeleteArchiveModal;
+            window.closeDeleteArchiveModal = closeDeleteArchiveModal;
+            window.confirmDeleteArchiveItem = confirmDeleteArchiveItem;
+            window.openNewDayModal = openNewDayModal;
+            window.closeNewDayModal = closeNewDayModal;
+            window.confirmStartNewDay = confirmStartNewDay;
+            window.downloadSelfContainedHtml = downloadSelfContainedHtml;
+            window.downloadBackupJson = downloadBackupJson;
+            window.handleBackupFileImport = handleBackupFileImport;
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initApp);
+            } else {
+                initApp();
+            }
+        })();
+    </script>
+</body>
+</html>
